@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-30T20:56:50.832Z",
+ "savedAt": "2026-11-30T20:57:03.038Z",
  "tokens": {
   "8367561a-6dcc-4e83-a0ca-f90c3a66c604": [
    {
@@ -27,12 +27,6 @@
    {
     "key": "dead",
     "label": "Dead"
-   }
-  ],
-  "f5ee439c-6fc4-4700-9a1d-243fbed5adba": [
-   {
-    "key": "custom:bardic inspiration",
-    "label": "Bardic Inspiration"
    }
   ],
   "fb3962db-9348-4eee-a22a-9823c553d82d": [
