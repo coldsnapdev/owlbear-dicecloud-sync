@@ -109,6 +109,15 @@ chipsToggle.addEventListener("change", () => {
   store(CHIPS_KEY, chipsToggle.checked ? undefined : "no");
   document.body.classList.toggle("hide-tile-status", !chipsToggle.checked);
 });
+// The dice roller and roll log on the right: shown unless switched off (remembered per browser).
+const DICE_COL_KEY = "dm-panel/dice-column";
+const diceColToggle = $<HTMLInputElement>("dice-toggle");
+diceColToggle.checked = read(DICE_COL_KEY) !== "no";
+document.body.classList.toggle("hide-dice", !diceColToggle.checked);
+diceColToggle.addEventListener("change", () => {
+  store(DICE_COL_KEY, diceColToggle.checked ? undefined : "no");
+  document.body.classList.toggle("hide-dice", !diceColToggle.checked);
+});
 
 // the live roll channel's code: should match the one in the Owlbear extension's popover
 // the fast routes to Owlbear: the direct link when this panel was opened from Owlbear's
