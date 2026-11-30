@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-06T08:50:54.586Z",
+ "savedAt": "2026-11-30T20:33:29.253Z",
  "tokens": {
   "8367561a-6dcc-4e83-a0ca-f90c3a66c604": [
    {
@@ -29,6 +29,10 @@
    {
     "key": "custom:grappling",
     "label": "Grappling"
+   },
+   {
+    "key": "custom:rage",
+    "label": "Rage"
    }
   ],
   "b4f3b0d3-edd6-4f28-81eb-e779747d5bdd": [
