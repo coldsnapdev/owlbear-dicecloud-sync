@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-30T20:49:37.649Z",
+ "savedAt": "2026-11-30T20:56:50.832Z",
  "tokens": {
   "8367561a-6dcc-4e83-a0ca-f90c3a66c604": [
    {
@@ -11,12 +11,6 @@
    {
     "key": "concentrating",
     "label": "Concentrating"
-   }
-  ],
-  "a0f60a4f-8881-436a-88ad-075fca2c9893": [
-   {
-    "key": "custom:rage",
-    "label": "Rage"
    }
   ],
   "b4f3b0d3-edd6-4f28-81eb-e779747d5bdd": [
