@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-30T20:57:03.038Z",
+ "savedAt": "2026-11-30T21:08:08.321Z",
  "tokens": {
   "8367561a-6dcc-4e83-a0ca-f90c3a66c604": [
    {
@@ -17,10 +17,6 @@
    {
     "key": "custom:drunk",
     "label": "Drunk"
-   },
-   {
-    "key": "charmed",
-    "label": "Charmed"
    }
   ],
   "4e4e6e1e-00c8-4171-81f2-05103924cd1b": [
