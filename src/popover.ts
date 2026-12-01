@@ -5,7 +5,7 @@ import { clearMatch, linkedPerson, linkTokens, loadCast, NAMER_KEY, setHidden, t
 import { CARD_CHANNEL, CARD_KEY, type CardMeta } from "./cardShared";
 import { FX_OFF_KEY, FX_PREVIEW_KEY } from "./fxShared";
 import { CLOCK_HIDE_KEY } from "./clock";
-import { hideAgain, reveal, VEIL_OFF_KEY, veilState } from "./veilShared";
+import { OPEN_SHOWN_KEY, setShown, veilState } from "./veilShared";
 import OBR, { type Item } from "@owlbear-rodeo/sdk";
 import {
   diceCloudLogin,
@@ -59,7 +59,7 @@ app.innerHTML = `
 
   <section class="block">
     <h2>Scene</h2>
-    <div class="row party-row"><button id="veil-btn" type="button">Reveal to players</button><label class="hint"><input id="veil-on" type="checkbox" checked /> Opens on black</label><span class="status" id="veil-status"></span></div>
+    <div class="row party-row"><button id="veil-btn" type="button">Show scene to players</button><span class="status" id="veil-status"></span></div>
     <div class="row"><input id="card-title" type="text" placeholder="Title card, e.g. The Shallow Tuber" /></div>
     <div class="row"><input id="card-time" type="text" placeholder="Time of day (blank: from the clock)" /><label class="hint"><input id="card-date" type="checkbox" checked /> Date &amp; time</label></div>
     <div class="row party-row"><button id="card-save" type="button">Save</button><button id="card-show" class="secondary" type="button">Show everyone now</button><span class="status" id="card-status"></span></div>
@@ -69,6 +69,10 @@ app.innerHTML = `
 
   <details class="settings">
     <summary>Settings</summary>
+    <div class="set">
+      <h3>Scenes</h3>
+      <label class="hint"><input id="veil-on" type="checkbox" checked /> New scenes open on black for players</label>
+    </div>
     <div class="set">
       <h3>DiceCloud login</h3>
       <input id="username" type="text" placeholder="Username or email" autocomplete="off" />
@@ -134,29 +138,29 @@ const veilBtn = document.getElementById("veil-btn") as HTMLButtonElement;
 const veilOn = document.getElementById("veil-on") as HTMLInputElement;
 async function showVeil() {
   const ready = await OBR.scene.isReady();
-  veilBtn.disabled = veilOn.disabled = !ready;
+  const v = await veilState();
+  veilOn.checked = v.opensOnBlack;
+  veilBtn.disabled = !ready;
   const st = document.getElementById("veil-status")!;
   if (!ready) {
     st.textContent = "";
     return;
   }
-  const v = await veilState();
-  veilOn.checked = v.applies;
-  const held = v.applies && !v.revealed;
-  veilBtn.textContent = held ? "Reveal to players" : "Black screen again";
-  veilBtn.className = held ? "" : "secondary";
-  veilBtn.style.display = v.applies ? "" : "none";
-  st.textContent = !v.applies ? "Players see this scene as it loads." : held ? "Players see black." : "Players can see the scene.";
-  st.className = `status ${held ? "error" : "ok"}`;
+  veilBtn.textContent = v.held ? "Show scene to players" : "Hide scene from players";
+  veilBtn.className = v.held ? "" : "secondary";
+  st.textContent = v.held ? "Players see black." : "Players can see the scene.";
+  st.className = `status ${v.held ? "error" : "ok"}`;
 }
 veilBtn.addEventListener("click", async () => {
-  const v = await veilState();
-  if (v.applies && !v.revealed) await reveal();
-  else await hideAgain();
-  setTimeout(showVeil, 150);
+  veilBtn.disabled = true;
+  try {
+    await setShown((await veilState()).held);
+  } finally {
+    setTimeout(showVeil, 150);
+  }
 });
 veilOn.addEventListener("change", async () => {
-  await OBR.scene.setMetadata({ [VEIL_OFF_KEY]: veilOn.checked ? undefined : true });
+  await OBR.room.setMetadata({ [OPEN_SHOWN_KEY]: veilOn.checked ? undefined : true });
   setTimeout(showVeil, 150);
 });
 const cardNow = (): CardMeta => ({

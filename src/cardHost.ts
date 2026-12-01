@@ -5,7 +5,7 @@ import OBR from "@owlbear-rodeo/sdk";
 import { BUILD } from "./build";
 import { CARD_CHANNEL, CARD_ID, CARD_KEY, subtitleFor, type CardMeta } from "./cardShared";
 import { CLOCK_KEY, validClock } from "./clock";
-import { isClear, VEIL_OFF_KEY, veilState } from "./veilShared";
+import { OPEN_SHOWN_KEY, veilState } from "./veilShared";
 
 export async function playCard(c?: CardMeta) {
   const card = c ?? ((await OBR.scene.getMetadata())[CARD_KEY] as CardMeta | undefined);
@@ -28,12 +28,13 @@ export async function startCardHost() {
   started = true;
   OBR.broadcast.onMessage(CARD_CHANNEL, (ev) => void playCard(ev.data as CardMeta | undefined));
   OBR.scene.onReadyChange(async (ready) => {
-    if (ready && (await OBR.scene.getMetadata())[VEIL_OFF_KEY]) setTimeout(() => void playCard(), 400);
+    // scenes that open shown play their card as they load; otherwise it waits for the reveal
+    if (ready && !(await veilState()).held && (await OBR.room.getMetadata())[OPEN_SHOWN_KEY]) setTimeout(() => void playCard(), 400);
   });
   let first = true;
   try {
     first = !sessionStorage.getItem("abelon.card.started");
     sessionStorage.setItem("abelon.card.started", "1");
   } catch { /* treat as first */ }
-  if (first && (await OBR.scene.isReady()) && isClear(await veilState())) setTimeout(() => void playCard(), 400);
+  if (first && (await OBR.scene.isReady()) && !(await veilState()).held) setTimeout(() => void playCard(), 400);
 }

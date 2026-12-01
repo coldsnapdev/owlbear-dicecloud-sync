@@ -1,17 +1,17 @@
-// Runs on every client. When a scene opens, players see black until the GM reveals it; the
-// reveal plays the scene's title card over the black, then the map fades in behind it.
-// The GM never sees the veil: the DM Panel button carries a dot while players are held.
+// Runs on every client. Players see black over a scene while it's hidden; showing it plays the
+// scene's title card over the black, then the map fades in behind it. The GM never sees the
+// black: the DM Panel button carries a dot while players are held.
 //
-// Which scene is revealed lives in the room. A scene switch, or reopening a scene in a later
-// session, always starts on black; a refresh or a late joiner mid-scene doesn't.
+// The GM's show/hide choice lives in the room, for one scene. A scene switch, or reopening a scene
+// in a later session, starts from the room's default again; a refresh or a late joiner doesn't.
 import OBR from "@owlbear-rodeo/sdk";
 import { BUILD } from "./build";
 import { CARD_KEY, subtitleFor, type CardMeta } from "./cardShared";
 import { playCard } from "./cardHost";
 import { CLOCK_KEY, validClock } from "./clock";
-import { hideAgain, REVEALED_KEY, SCENE_ID_KEY, VEIL_HELLO, VEIL_ID, VEIL_LIFT, VEIL_OFF_KEY, type Revealed, type VeilMsg } from "./veilShared";
+import { clearShown, heldFor, OPEN_SHOWN_KEY, SCENE_ID_KEY, SHOWN_KEY, VEIL_HELLO, VEIL_ID, VEIL_LIFT, type Shown, type VeilMsg } from "./veilShared";
 
-const STALE = 6 * 3600e3; // a reveal older than this belongs to an earlier session
+const STALE = 6 * 3600e3; // a choice older than this belongs to an earlier session
 const LAST = "abelon.veil.last";
 const CARD_MS = 6200; // the overlay's card, then the black lifting under it
 const FADE_MS = 1400;
@@ -99,17 +99,17 @@ async function loaded() {
     await OBR.scene.setMetadata({ [SCENE_ID_KEY]: id });
     scene = await OBR.scene.getMetadata();
   }
-  const r = (await OBR.room.getMetadata())[REVEALED_KEY] as Revealed | undefined;
+  const r = (await OBR.room.getMetadata())[SHOWN_KEY] as Shown | undefined;
   const prev = getLast();
   const switched = !!prev && !!id && prev !== id;
   const stale = !!r && Date.now() - r.at > STALE;
-  // A reveal made in the last minute or so is this scene's own: a slow client can finish
-  // loading after the GM has already revealed, and must not stay on black.
+  // A choice made in the last minute or so is this scene's own: a slow client can finish
+  // loading after the GM has already shown it, and must not stay on black.
   const justNow = !!r && !!id && r.scene === id && Date.now() - r.at < 90e3;
   needFresh = (switched || (!prev && stale)) && !justNow;
   atLoad = r?.at;
   if (id) setLast(id);
-  if (gm && needFresh && id && r?.scene === id) await hideAgain();
+  if (gm && needFresh && id && r?.scene === id) await clearShown();
   await evaluate();
 }
 
@@ -122,16 +122,15 @@ async function evaluate() {
   const [scene, room] = await Promise.all([OBR.scene.getMetadata(), OBR.room.getMetadata()]);
   const id = scene[SCENE_ID_KEY] as string | undefined;
   if (id && !getLast()) setLast(id);
-  const applies = !scene[VEIL_OFF_KEY];
-  const r = room[REVEALED_KEY] as Revealed | undefined;
-  let revealed = !!id && r?.scene === id;
-  if (revealed && needFresh) {
-    if (r!.at !== atLoad) needFresh = false;
-    else revealed = false;
+  const opensOnBlack = !room[OPEN_SHOWN_KEY];
+  let r = room[SHOWN_KEY] as Shown | undefined;
+  if (r && id && r.scene === id && needFresh) {
+    if (r.at !== atLoad) needFresh = false; // a choice made since this scene loaded
+    else r = undefined; // left over from an earlier visit
   }
-  const clear = !applies || revealed;
+  const clear = !heldFor(id, r, opensOnBlack);
   await badge(!clear);
-  const justRevealed = wasClear === false && clear && applies;
+  const justRevealed = wasClear === false && clear;
   wasClear = clear;
   if (!clear) return cover();
   if (justRevealed) {
