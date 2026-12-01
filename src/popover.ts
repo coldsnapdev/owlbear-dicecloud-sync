@@ -1,7 +1,7 @@
 import { BUILD, BUILD_NOTE } from "./build";
 import { liveBuild, refreshPages, REFRESH_CHANNEL } from "./refresh";
 import { LINK_STATUS_KEY, LIVE_STATUS_KEY, RELAY_STATUS_KEY } from "./live";
-import { clearMatch, linkedPerson, linkTokens, loadCast, NAMER_KEY, setHidden, type NamerData } from "./cast";
+import { applyDisplayName, clearMatch, linkedPerson, linkTokens, loadCast, NAMER_KEY, setHidden, type NamerData } from "./cast";
 import { CARD_CHANNEL, CARD_KEY, type CardMeta } from "./cardShared";
 import { FX_OFF_KEY, FX_PREVIEW_KEY } from "./fxShared";
 import { CLOCK_HIDE_KEY } from "./clock";
@@ -499,7 +499,19 @@ async function renderMappings() {
         const stats = companion
           ? await fetchCompanionStats(creatureId, session?.token)
           : await fetchCreatureStats(creatureId, session?.token);
-        await upsertMapping({ itemId: item.id, itemName: item.name, creatureId, companion });
+        // a party member is never disguised: drop any Namer placeholder and show their real name
+        let itemName = item.name;
+        const namer = item.metadata[NAMER_KEY] as NamerData | undefined;
+        if (namer) {
+          itemName = namer.realName || stats.name || item.name;
+          await OBR.scene.items.updateItems([item.id], (its) => {
+            for (const x of its) {
+              delete x.metadata[NAMER_KEY];
+              applyDisplayName(x, itemName);
+            }
+          });
+        }
+        await upsertMapping({ itemId: item.id, itemName, creatureId, companion });
         status.textContent = `✓ ${stats.name ?? (companion ? "Companion" : "Linked")}`;
         status.className = "status ok";
       } catch (err) {

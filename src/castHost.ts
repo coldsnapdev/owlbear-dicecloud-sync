@@ -83,12 +83,13 @@ async function drawTags() {
     const party = new Set(maps.map((m) => m.itemId));
     const tags: { t: Item; text: string; unsure: boolean }[] = [];
     for (const i of items) {
+      if (party.has(i.id)) continue; // party members are never in the cast
       const d = i.metadata[NAMER_KEY] as NamerData | undefined;
       if (d?.hidden && d.realName) {
         tags.push({ t: i, text: d.realName, unsure: false });
         continue;
       }
-      if (d || party.has(i.id) || linkedPerson(people, i)) continue;
+      if (d || linkedPerson(people, i)) continue;
       const base = i.name.replace(/\s*\d+$/, "").trim().toLowerCase();
       if (!base || generic.has(base)) continue; // creatures and generic stat blocks aren't people
       const hits = search(people, i.name).filter((p) => [p.name, ...(p.aka ?? [])].some((n) => n.toLowerCase() === base));
