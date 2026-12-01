@@ -81,6 +81,22 @@ async function drawTags() {
     // either because its name could mean several people or because nobody matches.
     const [{ people }, maps, generic] = await Promise.all([loadCast().catch(() => ({ people: [] as Person[] })), getMappings().catch(() => []), genericNames()]);
     const party = new Set(maps.map((m) => m.itemId));
+    // a party member is never disguised: if one still carries a Namer placeholder (linked to
+    // their sheet before that rule existed), put their real name back and forget the disguise
+    const disguised = items.filter((i) => party.has(i.id) && i.metadata[NAMER_KEY]);
+    if (disguised.length) {
+      await OBR.scene.items.updateItems(
+        disguised.map((i) => i.id),
+        (its) => {
+          for (const x of its) {
+            const d = x.metadata[NAMER_KEY] as NamerData | undefined;
+            delete x.metadata[NAMER_KEY];
+            if (d?.realName) applyDisplayName(x, d.realName);
+          }
+        },
+      );
+      return; // the item change re-runs the tags
+    }
     const tags: { t: Item; text: string; unsure: boolean }[] = [];
     for (const i of items) {
       if (party.has(i.id)) continue; // party members are never in the cast
