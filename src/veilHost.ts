@@ -103,7 +103,10 @@ async function loaded() {
   const prev = getLast();
   const switched = !!prev && !!id && prev !== id;
   const stale = !!r && Date.now() - r.at > STALE;
-  needFresh = switched || (!prev && stale);
+  // A reveal made in the last minute or so is this scene's own: a slow client can finish
+  // loading after the GM has already revealed, and must not stay on black.
+  const justNow = !!r && !!id && r.scene === id && Date.now() - r.at < 90e3;
+  needFresh = (switched || (!prev && stale)) && !justNow;
   atLoad = r?.at;
   if (id) setLast(id);
   if (gm && needFresh && id && r?.scene === id) await hideAgain();
