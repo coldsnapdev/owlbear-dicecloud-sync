@@ -1,4 +1,12 @@
 {
- "savedAt": "2026-12-03T09:21:13.204Z",
- "combatants": []
+ "savedAt": "2026-12-03T09:23:29.721Z",
+ "combatants": [
+  {
+   "itemId": "05f54696-f726-49a8-b724-1d5bbdc3325d",
+   "name": "Rot Beast",
+   "realName": "Rot Beast",
+   "initiative": 0,
+   "ac": 12
+  }
+ ]
 }
