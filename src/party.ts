@@ -21,15 +21,27 @@ export async function getParty(): Promise<PartyMember[]> {
   return Array.isArray(v) ? (v as PartyMember[]) : [];
 }
 
-/** Capture these tokens as the party: they become the whole party, replacing the old list. */
+/** Capture these tokens as the party: they become the whole party, replacing the old list.
+ *  Room metadata is small (16 KB for everything), so each member keeps only what's needed to
+ *  redraw the token: the name plate's rich text is rebuilt from its plain text. */
 export async function saveParty(items: Item[]): Promise<number> {
-  const now: PartyMember[] = [];
   const fresh = items.filter(isImage).map(
-    (i): PartyMember => ({ name: i.name, image: i.image, grid: i.grid, scale: i.scale, text: i.text, textItemType: i.textItemType }),
+    (i): PartyMember => ({
+      name: i.name,
+      image: i.image,
+      grid: i.grid,
+      scale: i.scale,
+      text: { ...i.text, richText: [] },
+      textItemType: i.textItemType,
+    }),
   );
-  const names = new Set(fresh.map((m) => m.name));
-  await OBR.room.setMetadata({ [PARTY_KEY]: [...now.filter((m) => !names.has(m.name)), ...fresh] });
+  await OBR.room.setMetadata({ [PARTY_KEY]: fresh });
   return fresh.length;
+}
+
+/** The room's shared data size, in bytes (Owlbear allows 16 KB). */
+export async function roomBytes(): Promise<number> {
+  return new Blob([JSON.stringify(await OBR.room.getMetadata())]).size;
 }
 
 export async function removeFromParty(name: string) {
@@ -49,7 +61,7 @@ export async function addPartyToScene(): Promise<number> {
   const tokens = todo.map((m, i) =>
     buildImage(m.image, m.grid)
       .name(m.name)
-      .text(m.text)
+      .text({ ...m.text, richText: m.text.richText?.length ? m.text.richText : [{ type: "paragraph", children: [{ text: m.text.plainText || m.name }] }] })
       .textItemType(m.textItemType)
       .scale(m.scale)
       .position({ x: Math.round(left + i * step), y: Math.round(centre.y) })

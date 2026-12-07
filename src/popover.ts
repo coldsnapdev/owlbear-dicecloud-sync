@@ -16,7 +16,7 @@ import {
 } from "./dicecloud";
 import { isForgeUnit, readForgeStats } from "./forge";
 import { getGitHubToken, getMailboxStatus, setGitHubToken } from "./mailbox";
-import { addPartyToScene, getParty, removeFromParty, saveParty } from "./party";
+import { addPartyToScene, getParty, removeFromParty, roomBytes, saveParty } from "./party";
 import {
   getCharacterLinks,
   getMappings,
@@ -109,16 +109,26 @@ document.getElementById("party-members")!.addEventListener("click", async (e) =>
   await showParty();
 });
 document.getElementById("party-save")!.addEventListener("click", async () => {
-  const linked = new Set((await getMappings()).filter((m) => !m.companion).map((m) => m.itemId));
-  const items = (await OBR.scene.items.getItems()).filter((i) => linked.has(i.id));
-  if (!items.length) {
-    partyStatus.textContent = "No sheet-linked tokens in this scene";
-    return;
+  partyStatus.textContent = "Saving…";
+  partyStatus.className = "status";
+  try {
+    const linked = new Set((await getMappings()).filter((m) => !m.companion).map((m) => m.itemId));
+    const items = (await OBR.scene.items.getItems()).filter((i) => linked.has(i.id));
+    if (!items.length) {
+      partyStatus.textContent = "No sheet-linked tokens in this scene";
+      return;
+    }
+    const n = await saveParty(items);
+    partyStatus.textContent = `Saved ${n} as the party`;
+    partyStatus.className = "status ok";
+    await showParty();
+    setTimeout(() => (partyStatus.textContent = ""), 2500);
+  } catch (err) {
+    console.error("[abelon] save party:", err);
+    const kb = (await roomBytes().catch(() => 0)) / 1024;
+    partyStatus.textContent = `Couldn't save: ${err instanceof Error ? err.message : String(err)}${kb ? ` (room data ${kb.toFixed(1)} of 16 KB)` : ""}`;
+    partyStatus.className = "status error";
   }
-  const n = await saveParty(items);
-  partyStatus.textContent = `Saved ${n} as the party`;
-  await showParty();
-  setTimeout(() => (partyStatus.textContent = ""), 2000);
 });
 // --- Scene: the title card and screen effects ----------------------------------------------
 async function loadSceneBits() {
