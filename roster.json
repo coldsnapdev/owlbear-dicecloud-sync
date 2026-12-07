@@ -1,18 +1,18 @@
 {
- "savedAt": "2026-12-07T21:25:35.677Z",
+ "savedAt": "2026-12-07T21:25:41.705Z",
  "combatants": [
   {
    "itemId": "f2794ad1-5316-4b24-a845-6843362fd199",
    "name": "Rot Skulker 4",
    "realName": "Rot Skulker 4",
-   "initiative": 0,
+   "initiative": 14,
    "ac": 10
   },
   {
    "itemId": "b31de989-a409-4754-8bac-77d58770b768",
    "name": "Rot Skulker 1",
    "realName": "Rot Skulker 1",
-   "initiative": 0,
+   "initiative": 4,
    "ac": 10
   }
  ]
