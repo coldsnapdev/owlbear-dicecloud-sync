@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "savedAt": "2026-12-07T21:02:14.800Z",
+ "savedAt": "2026-12-07T21:02:29.809Z",
  "entries": [
   {
    "at": "2026-12-07T20:53:00.162Z",
@@ -62,6 +62,13 @@
    "turn": "Jenok",
    "kind": "hp",
    "text": "Rot Beast: 44 → 34/45 (Typed \"-10\")"
+  },
+  {
+   "at": "2026-12-07T21:02:14.807Z",
+   "round": 2,
+   "turn": "An",
+   "kind": "turn",
+   "text": "Round 2 · An's turn"
   }
  ]
 }
