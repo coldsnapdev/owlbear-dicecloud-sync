@@ -1,12 +1,6 @@
 {
- "savedAt": "2026-12-07T21:27:07.285Z",
+ "savedAt": "2026-12-07T21:27:14.103Z",
  "combatants": [
-  {
-   "itemId": "669c094d-7cf9-4b2b-9b59-0f9deea4b83f",
-   "name": "Kal",
-   "initiative": 24,
-   "ac": 15
-  },
   {
    "itemId": "31badfd2-2213-4150-bde6-bb3bf011ffae",
    "name": "Danzel",
@@ -18,6 +12,12 @@
    "name": "Tenok",
    "initiative": 15,
    "ac": 16
+  },
+  {
+   "itemId": "669c094d-7cf9-4b2b-9b59-0f9deea4b83f",
+   "name": "Kal",
+   "initiative": 15,
+   "ac": 15
   },
   {
    "itemId": "f2794ad1-5316-4b24-a845-6843362fd199",
