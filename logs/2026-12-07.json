@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "savedAt": "2026-12-07T20:58:02.999Z",
+ "savedAt": "2026-12-07T20:58:26.611Z",
  "entries": [
   {
    "at": "2026-12-07T20:53:00.162Z",
@@ -27,6 +27,13 @@
    "turn": "Rot Beast",
    "kind": "turn",
    "text": "Rot Beast's turn"
+  },
+  {
+   "at": "2026-12-07T20:58:11.610Z",
+   "round": 1,
+   "turn": "Rot Beast",
+   "kind": "roll",
+   "text": "Rot Beast · Lunge: 11 to hit d20 7 + 4misses An AC 16"
   }
  ]
 }
