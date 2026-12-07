@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "savedAt": "2026-12-07T21:11:41.248Z",
+ "savedAt": "2026-12-07T21:12:20.225Z",
  "entries": [
   {
    "at": "2026-12-07T20:53:00.162Z",
@@ -111,6 +111,20 @@
    "turn": "Rot Beast",
    "kind": "turn",
    "text": "Rot Beast's turn"
+  },
+  {
+   "at": "2026-12-07T21:11:50.281Z",
+   "round": 2,
+   "turn": "Rot Beast",
+   "kind": "roll",
+   "text": "Rot Beast · Lunge: 7 to hit d20 3 + 4misses An AC 16"
+  },
+  {
+   "at": "2026-12-07T21:12:05.217Z",
+   "round": 2,
+   "turn": "Jenok",
+   "kind": "turn",
+   "text": "Jenok's turn"
   }
  ]
 }
