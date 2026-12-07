@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "savedAt": "2026-12-07T20:57:06.897Z",
+ "savedAt": "2026-12-07T20:58:02.999Z",
  "entries": [
   {
    "at": "2026-12-07T20:53:00.162Z",
@@ -13,6 +13,20 @@
    "round": 0,
    "kind": "hp",
    "text": "Rot Beast: 45 → 34/45 (Typed \"-11\")"
+  },
+  {
+   "at": "2026-12-07T20:57:46.834Z",
+   "round": 1,
+   "turn": "An",
+   "kind": "turn",
+   "text": "Round 1 · An's turn"
+  },
+  {
+   "at": "2026-12-07T20:57:47.999Z",
+   "round": 1,
+   "turn": "Rot Beast",
+   "kind": "turn",
+   "text": "Rot Beast's turn"
   }
  ]
 }
