@@ -1,16 +1,16 @@
 {
- "savedAt": "2026-12-07T21:27:14.103Z",
+ "savedAt": "2026-12-07T21:27:20.094Z",
  "combatants": [
+  {
+   "itemId": "6817c5bd-d7f7-41d3-a1e4-f4c0e7bc5133",
+   "name": "Tenok",
+   "initiative": 24,
+   "ac": 16
+  },
   {
    "itemId": "31badfd2-2213-4150-bde6-bb3bf011ffae",
    "name": "Danzel",
    "initiative": 19,
-   "ac": 16
-  },
-  {
-   "itemId": "6817c5bd-d7f7-41d3-a1e4-f4c0e7bc5133",
-   "name": "Tenok",
-   "initiative": 15,
    "ac": 16
   },
   {
