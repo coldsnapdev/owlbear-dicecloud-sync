@@ -1,11 +1,17 @@
 {
- "savedAt": "2026-12-07T21:27:04.191Z",
+ "savedAt": "2026-12-07T21:27:07.285Z",
  "combatants": [
   {
    "itemId": "669c094d-7cf9-4b2b-9b59-0f9deea4b83f",
    "name": "Kal",
    "initiative": 24,
    "ac": 15
+  },
+  {
+   "itemId": "31badfd2-2213-4150-bde6-bb3bf011ffae",
+   "name": "Danzel",
+   "initiative": 19,
+   "ac": 16
   },
   {
    "itemId": "6817c5bd-d7f7-41d3-a1e4-f4c0e7bc5133",
@@ -26,12 +32,6 @@
    "realName": "Rot Skulker 1",
    "initiative": 4,
    "ac": 10
-  },
-  {
-   "itemId": "31badfd2-2213-4150-bde6-bb3bf011ffae",
-   "name": "Danzel",
-   "initiative": 0,
-   "ac": 16
   }
  ]
 }
