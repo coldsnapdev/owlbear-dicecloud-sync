@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "savedAt": "2026-12-07T21:25:53.608Z",
+ "savedAt": "2026-12-07T21:27:41.273Z",
  "entries": [
   {
    "at": "2026-12-07T20:53:00.162Z",
@@ -255,6 +255,13 @@
    "round": 0,
    "kind": "roll",
    "text": "Rot Skulker 4 · Initiative: 14 d20 15 − 1"
+  },
+  {
+   "at": "2026-12-07T21:27:26.267Z",
+   "round": 1,
+   "turn": "Tenok",
+   "kind": "turn",
+   "text": "Round 1 · Tenok's turn"
   }
  ]
 }
