@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "savedAt": "2026-12-07T21:09:46.532Z",
+ "savedAt": "2026-12-07T21:11:41.248Z",
  "entries": [
   {
    "at": "2026-12-07T20:53:00.162Z",
@@ -104,6 +104,13 @@
    "turn": "An",
    "kind": "hp",
    "text": "Jenok: 41 → 39/41 (Changed on their DiceCloud sheet)"
+  },
+  {
+   "at": "2026-12-07T21:11:26.248Z",
+   "round": 2,
+   "turn": "Rot Beast",
+   "kind": "turn",
+   "text": "Rot Beast's turn"
   }
  ]
 }
