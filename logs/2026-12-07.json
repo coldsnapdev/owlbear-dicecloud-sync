@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "savedAt": "2026-12-07T21:20:13.688Z",
+ "savedAt": "2026-12-07T21:21:10.418Z",
  "entries": [
   {
    "at": "2026-12-07T20:53:00.162Z",
@@ -209,6 +209,13 @@
    "turn": "Rot Beast",
    "kind": "roll",
    "text": "Rot Beast · Lunge: 8 necrotic 1 + 5 + 2"
+  },
+  {
+   "at": "2026-12-07T21:20:55.412Z",
+   "round": 4,
+   "turn": "Jenok",
+   "kind": "turn",
+   "text": "Jenok's turn"
   }
  ]
 }
