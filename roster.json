@@ -1,6 +1,12 @@
 {
- "savedAt": "2026-12-07T20:53:24.445Z",
+ "savedAt": "2026-12-07T20:53:28.428Z",
  "combatants": [
+  {
+   "itemId": "2bdb56ae-74dc-4f1d-9f90-a54c3de54e6f",
+   "name": "An",
+   "initiative": 21,
+   "ac": 16
+  },
   {
    "itemId": "05f54696-f726-49a8-b724-1d5bbdc3325d",
    "name": "Rot Beast",
@@ -13,12 +19,6 @@
    "name": "Jenok",
    "initiative": 15,
    "ac": 15
-  },
-  {
-   "itemId": "2bdb56ae-74dc-4f1d-9f90-a54c3de54e6f",
-   "name": "An",
-   "initiative": 0,
-   "ac": 16
   }
  ]
 }
