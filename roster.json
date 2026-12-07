@@ -1,4 +1,12 @@
 {
- "savedAt": "2026-12-07T21:22:17.703Z",
- "combatants": []
+ "savedAt": "2026-12-07T21:25:31.687Z",
+ "combatants": [
+  {
+   "itemId": "b31de989-a409-4754-8bac-77d58770b768",
+   "name": "Rot Skulker 1",
+   "realName": "Rot Skulker 1",
+   "initiative": 0,
+   "ac": 10
+  }
+ ]
 }
