@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "savedAt": "2026-12-07T21:27:41.273Z",
+ "savedAt": "2026-12-07T21:29:34.842Z",
  "entries": [
   {
    "at": "2026-12-07T20:53:00.162Z",
@@ -262,6 +262,12 @@
    "turn": "Tenok",
    "kind": "turn",
    "text": "Round 1 · Tenok's turn"
+  },
+  {
+   "at": "2026-12-07T21:29:19.839Z",
+   "round": 1,
+   "kind": "turn",
+   "text": "Combat ended"
   }
  ]
 }
