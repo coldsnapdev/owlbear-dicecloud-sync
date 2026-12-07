@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "savedAt": "2026-12-07T21:21:10.418Z",
+ "savedAt": "2026-12-07T21:21:49.535Z",
  "entries": [
   {
    "at": "2026-12-07T20:53:00.162Z",
@@ -216,6 +216,27 @@
    "turn": "Jenok",
    "kind": "turn",
    "text": "Jenok's turn"
+  },
+  {
+   "at": "2026-12-07T21:21:30.968Z",
+   "round": 4,
+   "turn": "Jenok",
+   "kind": "hp",
+   "text": "Rot Beast: 8 → 0/45 (Typed \"0\")"
+  },
+  {
+   "at": "2026-12-07T21:21:34.531Z",
+   "round": 4,
+   "turn": "Jenok",
+   "kind": "fallen",
+   "text": "Rot Beast: dead"
+  },
+  {
+   "at": "2026-12-07T21:21:34.532Z",
+   "round": 4,
+   "turn": "Jenok",
+   "kind": "status",
+   "text": "Rot Beast: + Dead"
   }
  ]
 }
