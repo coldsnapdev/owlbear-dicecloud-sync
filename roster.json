@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-07T20:53:15.550Z",
+ "savedAt": "2026-12-07T20:53:24.445Z",
  "combatants": [
   {
    "itemId": "05f54696-f726-49a8-b724-1d5bbdc3325d",
@@ -11,7 +11,7 @@
   {
    "itemId": "7594b42a-9434-409a-95f2-39ea2eb13545",
    "name": "Jenok",
-   "initiative": 0,
+   "initiative": 15,
    "ac": 15
   },
   {
