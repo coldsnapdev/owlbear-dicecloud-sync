@@ -16,7 +16,7 @@ import {
 } from "./dicecloud";
 import { isForgeUnit, readForgeStats } from "./forge";
 import { getGitHubToken, getMailboxStatus, setGitHubToken } from "./mailbox";
-import { addPartyToScene, getParty, saveParty } from "./party";
+import { addPartyToScene, getParty, removeFromParty, saveParty } from "./party";
 import {
   getCharacterLinks,
   getMappings,
@@ -46,7 +46,8 @@ app.innerHTML = `
 
   <section class="block">
     <h2>Party</h2>
-    <div class="row party-row"><button id="party-add" type="button">Add party to scene</button><button id="party-save" class="secondary" type="button" title="Remember the sheet-linked tokens in this scene as the party">Save party</button><span id="party-status" class="status"></span></div>
+    <div class="row party-row"><button id="party-add" type="button">Add party to scene</button><button id="party-save" class="secondary" type="button" title="Make the sheet-linked tokens in this scene the whole party">Save party from this scene</button><span id="party-status" class="status"></span></div>
+    <div class="party-members" id="party-members"></div>
     <div id="mapping-list">Loading tokens…</div>
     <div id="ignored-list"></div>
   </section>
@@ -95,8 +96,18 @@ app.innerHTML = `
 const partyStatus = document.getElementById("party-status")!;
 async function showParty() {
   const party = await getParty();
-  partyStatus.textContent = party.length ? `${party.length} in party: ${party.map((m) => m.name).join(", ")}` : "No party saved yet";
+  partyStatus.textContent = party.length ? "" : "No party saved yet";
+  const box = document.getElementById("party-members")!;
+  box.innerHTML = party
+    .map((m) => `<span class="member">${m.name.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`)}<button type="button" class="member-x" title="Remove from the party" data-name="${encodeURIComponent(m.name)}">×</button></span>`)
+    .join("");
 }
+document.getElementById("party-members")!.addEventListener("click", async (e) => {
+  const b = (e.target as HTMLElement).closest<HTMLButtonElement>(".member-x");
+  if (!b) return;
+  await removeFromParty(decodeURIComponent(b.dataset.name!));
+  await showParty();
+});
 document.getElementById("party-save")!.addEventListener("click", async () => {
   const linked = new Set((await getMappings()).filter((m) => !m.companion).map((m) => m.itemId));
   const items = (await OBR.scene.items.getItems()).filter((i) => linked.has(i.id));
@@ -105,8 +116,9 @@ document.getElementById("party-save")!.addEventListener("click", async () => {
     return;
   }
   const n = await saveParty(items);
-  partyStatus.textContent = `Saved ${n}`;
-  setTimeout(showParty, 1500);
+  partyStatus.textContent = `Saved ${n} as the party`;
+  await showParty();
+  setTimeout(() => (partyStatus.textContent = ""), 2000);
 });
 // --- Scene: the title card and screen effects ----------------------------------------------
 async function loadSceneBits() {

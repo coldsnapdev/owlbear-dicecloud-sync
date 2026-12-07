@@ -67,6 +67,10 @@
       .settings summary { font-weight: 600; color: var(--brass); text-transform: uppercase; letter-spacing: .04em; }
       .set { margin-top: 8px; }
       .party-row { flex-wrap: wrap; margin: 4px 0 6px; }
+      .party-members { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 6px; }
+      .party-members .member { display: inline-flex; align-items: center; gap: 2px; padding: 1px 2px 1px 8px; border: 1px solid rgba(255,255,255,.18); border-radius: 10px; font-size: 12px; }
+      .party-members .member-x { background: none; border: none; color: inherit; opacity: .6; cursor: pointer; padding: 0 5px; font-size: 13px; line-height: 1; }
+      .party-members .member-x:hover { opacity: 1; }
       .party-row .status { flex-basis: 100%; }
     </style>
   </head>

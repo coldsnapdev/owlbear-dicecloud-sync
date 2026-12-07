@@ -21,9 +21,9 @@ export async function getParty(): Promise<PartyMember[]> {
   return Array.isArray(v) ? (v as PartyMember[]) : [];
 }
 
-/** Capture these tokens as the party (replacing members with the same name). */
+/** Capture these tokens as the party: they become the whole party, replacing the old list. */
 export async function saveParty(items: Item[]): Promise<number> {
-  const now = await getParty();
+  const now: PartyMember[] = [];
   const fresh = items.filter(isImage).map(
     (i): PartyMember => ({ name: i.name, image: i.image, grid: i.grid, scale: i.scale, text: i.text, textItemType: i.textItemType }),
   );
