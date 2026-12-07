@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-07T21:08:43.300Z",
+ "savedAt": "2026-12-07T21:15:49.970Z",
  "tokens": {
   "8367561a-6dcc-4e83-a0ca-f90c3a66c604": [
    {
@@ -33,12 +33,6 @@
    {
     "key": "custom:rage",
     "label": "Rage"
-   }
-  ],
-  "05f54696-f726-49a8-b724-1d5bbdc3325d": [
-   {
-    "key": "slowed",
-    "label": "Slowed"
    }
   ]
  }
