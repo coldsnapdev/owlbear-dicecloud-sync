@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "savedAt": "2026-12-07T21:21:49.535Z",
+ "savedAt": "2026-12-07T21:22:29.396Z",
  "entries": [
   {
    "at": "2026-12-07T20:53:00.162Z",
@@ -237,6 +237,12 @@
    "turn": "Jenok",
    "kind": "status",
    "text": "Rot Beast: + Dead"
+  },
+  {
+   "at": "2026-12-07T21:22:14.395Z",
+   "round": 4,
+   "kind": "turn",
+   "text": "Combat ended"
   }
  ]
 }
