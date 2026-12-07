@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "savedAt": "2026-12-07T21:22:29.396Z",
+ "savedAt": "2026-12-07T21:25:53.608Z",
  "entries": [
   {
    "at": "2026-12-07T20:53:00.162Z",
@@ -243,6 +243,18 @@
    "round": 4,
    "kind": "turn",
    "text": "Combat ended"
+  },
+  {
+   "at": "2026-12-07T21:25:36.340Z",
+   "round": 0,
+   "kind": "roll",
+   "text": "Rot Skulker 1 · Initiative: 4 d20 5 − 1"
+  },
+  {
+   "at": "2026-12-07T21:25:38.597Z",
+   "round": 0,
+   "kind": "roll",
+   "text": "Rot Skulker 4 · Initiative: 14 d20 15 − 1"
   }
  ]
 }
