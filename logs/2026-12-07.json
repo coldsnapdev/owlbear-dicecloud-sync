@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "savedAt": "2026-12-07T21:12:52.009Z",
+ "savedAt": "2026-12-07T21:13:12.747Z",
  "entries": [
   {
    "at": "2026-12-07T20:53:00.162Z",
@@ -132,6 +132,13 @@
    "turn": "Jenok",
    "kind": "hp",
    "text": "Rot Beast: 28 → 18/45 (Typed \"-10\")"
+  },
+  {
+   "at": "2026-12-07T21:12:57.746Z",
+   "round": 2,
+   "turn": "Jenok",
+   "kind": "roll",
+   "text": "Rot Beast · Lunge: 13 to hit d20 9 + 4misses Jenok AC 15"
   }
  ]
 }
