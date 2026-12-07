@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "savedAt": "2026-12-07T21:19:40.402Z",
+ "savedAt": "2026-12-07T21:20:13.688Z",
  "entries": [
   {
    "at": "2026-12-07T20:53:00.162Z",
@@ -188,6 +188,27 @@
    "turn": "An",
    "kind": "hp",
    "text": "Rot Beast: 18 → 8/45 (Typed \"-10\")"
+  },
+  {
+   "at": "2026-12-07T21:19:41.900Z",
+   "round": 4,
+   "turn": "Rot Beast",
+   "kind": "turn",
+   "text": "Rot Beast's turn"
+  },
+  {
+   "at": "2026-12-07T21:19:50.833Z",
+   "round": 4,
+   "turn": "Rot Beast",
+   "kind": "roll",
+   "text": "Rot Beast · Lunge: 15 to hit d20 11 + 4hits Jenok AC 15"
+  },
+  {
+   "at": "2026-12-07T21:19:58.678Z",
+   "round": 4,
+   "turn": "Rot Beast",
+   "kind": "roll",
+   "text": "Rot Beast · Lunge: 8 necrotic 1 + 5 + 2"
   }
  ]
 }
