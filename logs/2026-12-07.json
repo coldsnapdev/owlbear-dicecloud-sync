@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "savedAt": "2026-12-07T21:29:34.842Z",
+ "savedAt": "2026-12-07T21:34:53.972Z",
  "entries": [
   {
    "at": "2026-12-07T20:53:00.162Z",
@@ -268,6 +268,12 @@
    "round": 1,
    "kind": "turn",
    "text": "Combat ended"
+  },
+  {
+   "at": "2026-12-07T21:34:38.970Z",
+   "round": 0,
+   "kind": "status",
+   "text": "Jenok: − Rage"
   }
  ]
 }
