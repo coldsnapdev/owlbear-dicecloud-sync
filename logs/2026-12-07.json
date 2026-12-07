@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "savedAt": "2026-12-07T21:13:30.845Z",
+ "savedAt": "2026-12-07T21:16:15.067Z",
  "entries": [
   {
    "at": "2026-12-07T20:53:00.162Z",
@@ -146,6 +146,27 @@
    "turn": "An",
    "kind": "turn",
    "text": "Round 3 · An's turn"
+  },
+  {
+   "at": "2026-12-07T21:15:42.718Z",
+   "round": 3,
+   "turn": "Rot Beast",
+   "kind": "turn",
+   "text": "Rot Beast's turn"
+  },
+  {
+   "at": "2026-12-07T21:15:49.264Z",
+   "round": 3,
+   "turn": "Rot Beast",
+   "kind": "status",
+   "text": "Rot Beast: − Slowed"
+  },
+  {
+   "at": "2026-12-07T21:16:00.065Z",
+   "round": 3,
+   "turn": "Rot Beast",
+   "kind": "roll",
+   "text": "Rot Beast · Lunge: 14 to hit d20 10 + 4"
   }
  ]
 }
