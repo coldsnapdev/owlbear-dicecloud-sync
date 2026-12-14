@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "savedAt": "2026-12-14T22:08:40.475Z",
+ "savedAt": "2026-12-14T22:10:44.326Z",
  "entries": [
   {
    "at": "2026-12-14T21:58:53.885Z",
@@ -84,6 +84,13 @@
    "turn": "An",
    "kind": "turn",
    "text": "An's turn"
+  },
+  {
+   "at": "2026-12-14T22:10:29.317Z",
+   "round": 1,
+   "turn": "Jenok",
+   "kind": "turn",
+   "text": "Jenok's turn"
   }
  ]
 }
