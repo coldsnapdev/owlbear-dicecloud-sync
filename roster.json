@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-14T21:58:41.458Z",
+ "savedAt": "2026-12-14T21:58:45.236Z",
  "combatants": [
   {
    "itemId": "b28ca1c1-6920-4a6d-aa13-3818986444b6",
@@ -7,6 +7,12 @@
    "realName": "Rot Monstrosity 1",
    "initiative": 0,
    "ac": 14
+  },
+  {
+   "itemId": "267fac38-3513-455a-8a59-84c8e286ad26",
+   "name": "Kal",
+   "initiative": 0,
+   "ac": 16
   },
   {
    "itemId": "03a1c8df-1743-4efd-8dd5-4587684b2930",
