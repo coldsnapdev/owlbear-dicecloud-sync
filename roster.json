@@ -1,18 +1,18 @@
 {
- "savedAt": "2026-12-14T21:58:56.998Z",
+ "savedAt": "2026-12-14T21:59:09.358Z",
  "combatants": [
+  {
+   "itemId": "80016fa7-dc65-44c7-99d3-bf3267732b8a",
+   "name": "Tenok",
+   "initiative": 24,
+   "ac": 16
+  },
   {
    "itemId": "b28ca1c1-6920-4a6d-aa13-3818986444b6",
    "name": "Rot Monstrosity 1",
    "realName": "Rot Monstrosity 1",
    "initiative": 15,
    "ac": 14
-  },
-  {
-   "itemId": "80016fa7-dc65-44c7-99d3-bf3267732b8a",
-   "name": "Tenok",
-   "initiative": 0,
-   "ac": 16
   },
   {
    "itemId": "267fac38-3513-455a-8a59-84c8e286ad26",
