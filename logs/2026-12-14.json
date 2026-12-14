@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "savedAt": "2026-12-14T22:38:36.771Z",
+ "savedAt": "2026-12-14T22:39:13.061Z",
  "entries": [
   {
    "at": "2026-12-14T21:58:53.885Z",
@@ -315,6 +315,13 @@
    "turn": "Jenok",
    "kind": "turn",
    "text": "Round 3 · Jenok's turn"
+  },
+  {
+   "at": "2026-12-14T22:38:58.051Z",
+   "round": 3,
+   "turn": "Jenok",
+   "kind": "hp",
+   "text": "Rot Monstrosity 1: 111 → 91/136 (Typed \"-20\")"
   }
  ]
 }
