@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-14T21:59:19.946Z",
+ "savedAt": "2026-12-14T21:59:24.155Z",
  "combatants": [
   {
    "itemId": "80016fa7-dc65-44c7-99d3-bf3267732b8a",
@@ -27,16 +27,16 @@
    "ac": 16
   },
   {
+   "itemId": "f0da4bc6-2228-441c-9c08-98b452e754e8",
+   "name": "An",
+   "initiative": 8,
+   "ac": 17
+  },
+  {
    "itemId": "03a1c8df-1743-4efd-8dd5-4587684b2930",
    "name": "Jenok",
    "initiative": 7,
    "ac": 15
-  },
-  {
-   "itemId": "f0da4bc6-2228-441c-9c08-98b452e754e8",
-   "name": "An",
-   "initiative": 0,
-   "ac": 17
   }
  ]
 }
