@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "savedAt": "2026-12-14T22:24:21.697Z",
+ "savedAt": "2026-12-14T22:26:35.985Z",
  "entries": [
   {
    "at": "2026-12-14T21:58:53.885Z",
@@ -196,6 +196,27 @@
    "turn": "Jenok",
    "kind": "turn",
    "text": "Jenok's turn"
+  },
+  {
+   "at": "2026-12-14T22:26:04.780Z",
+   "round": 2,
+   "turn": "Rot Dreg",
+   "kind": "turn",
+   "text": "Rot Dreg's turn"
+  },
+  {
+   "at": "2026-12-14T22:26:11.276Z",
+   "round": 3,
+   "turn": "Tenok",
+   "kind": "turn",
+   "text": "Round 3 · Tenok's turn"
+  },
+  {
+   "at": "2026-12-14T22:26:20.980Z",
+   "round": 3,
+   "turn": "Tenok",
+   "kind": "status",
+   "text": "Kal: + Concentrating"
   }
  ]
 }
