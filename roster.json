@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-14T21:59:24.155Z",
+ "savedAt": "2026-12-14T22:08:08.512Z",
  "combatants": [
   {
    "itemId": "80016fa7-dc65-44c7-99d3-bf3267732b8a",
@@ -37,6 +37,12 @@
    "name": "Jenok",
    "initiative": 7,
    "ac": 15
+  },
+  {
+   "itemId": "de55a2b0-1f47-4744-8211-69519e3e3208",
+   "name": "Rot Dreg 4",
+   "initiative": 3,
+   "ac": 8
   }
  ]
 }
