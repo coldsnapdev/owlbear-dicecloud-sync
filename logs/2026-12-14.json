@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "savedAt": "2026-12-14T22:41:45.483Z",
+ "savedAt": "2026-12-14T22:42:37.024Z",
  "entries": [
   {
    "at": "2026-12-14T21:58:53.885Z",
@@ -357,6 +357,27 @@
    "turn": "Rot Monstrosity 1",
    "kind": "roll",
    "text": "Rot Monstrosity 1 · Surge: 10 necrotic 1 + 2 + 3 + 4"
+  },
+  {
+   "at": "2026-12-14T22:42:07.182Z",
+   "round": 4,
+   "turn": "Rot Monstrosity 1",
+   "kind": "hp",
+   "text": "Rot Monstrosity 1: 86 → 8/136 (Typed \"-78\")"
+  },
+  {
+   "at": "2026-12-14T22:42:11.383Z",
+   "round": 4,
+   "turn": "Rot Monstrosity 1",
+   "kind": "hp",
+   "text": "Rot Monstrosity 1: 8 → 78/136 (Typed \"78\")"
+  },
+  {
+   "at": "2026-12-14T22:42:22.012Z",
+   "round": 4,
+   "turn": "Rot Monstrosity 1",
+   "kind": "hp",
+   "text": "Jenok: 51 → 43/53 (Changed on their DiceCloud sheet)"
   }
  ]
 }
