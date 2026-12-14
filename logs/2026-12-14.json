@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "savedAt": "2026-12-14T22:31:51.110Z",
+ "savedAt": "2026-12-14T22:32:37.065Z",
  "entries": [
   {
    "at": "2026-12-14T21:58:53.885Z",
@@ -273,6 +273,13 @@
    "turn": "An",
    "kind": "turn",
    "text": "An's turn"
+  },
+  {
+   "at": "2026-12-14T22:32:22.062Z",
+   "round": 3,
+   "turn": "An",
+   "kind": "hp",
+   "text": "Tenok: 12 → 16/40 (Changed on their DiceCloud sheet)"
   }
  ]
 }
