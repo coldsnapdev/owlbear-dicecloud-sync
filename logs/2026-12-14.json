@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "savedAt": "2026-12-14T22:44:59.851Z",
+ "savedAt": "2026-12-14T22:45:54.173Z",
  "entries": [
   {
    "at": "2026-12-14T21:58:53.885Z",
@@ -399,6 +399,34 @@
    "turn": "Danzel",
    "kind": "turn",
    "text": "Danzel's turn"
+  },
+  {
+   "at": "2026-12-14T22:45:18.480Z",
+   "round": 4,
+   "turn": "Danzel",
+   "kind": "status",
+   "text": "Kal: − Concentrating"
+  },
+  {
+   "at": "2026-12-14T22:45:19.858Z",
+   "round": 4,
+   "turn": "Rot Skulker",
+   "kind": "turn",
+   "text": "Rot Skulker's turn"
+  },
+  {
+   "at": "2026-12-14T22:45:31.201Z",
+   "round": 4,
+   "turn": "Rot Skulker",
+   "kind": "roll",
+   "text": "Rot Skulker · Lunge: 5 to hit d20 4 + 1misses Jenok AC 15"
+  },
+  {
+   "at": "2026-12-14T22:45:39.162Z",
+   "round": 4,
+   "turn": "Kal",
+   "kind": "turn",
+   "text": "Kal's turn"
   }
  ]
 }
