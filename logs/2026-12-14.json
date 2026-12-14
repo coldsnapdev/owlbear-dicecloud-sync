@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "savedAt": "2026-12-14T22:16:43.270Z",
+ "savedAt": "2026-12-14T22:17:29.571Z",
  "entries": [
   {
    "at": "2026-12-14T21:58:53.885Z",
@@ -119,6 +119,13 @@
    "turn": "Rot Monstrosity 1",
    "kind": "roll",
    "text": "Rot Monstrosity 1 · Surge: 24 to hit d20 17 + 7"
+  },
+  {
+   "at": "2026-12-14T22:17:14.569Z",
+   "round": 2,
+   "turn": "Rot Monstrosity 1",
+   "kind": "roll",
+   "text": "Rot Monstrosity 1 · Surge: 19 necrotic 5 + 4 + 6 + 4"
   }
  ]
 }
