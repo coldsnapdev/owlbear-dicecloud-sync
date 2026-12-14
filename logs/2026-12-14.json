@@ -1,12 +1,26 @@
 {
  "date": "2026-12-14",
- "savedAt": "2026-12-14T21:59:08.891Z",
+ "savedAt": "2026-12-14T22:04:08.876Z",
  "entries": [
   {
    "at": "2026-12-14T21:58:53.885Z",
    "round": 0,
    "kind": "roll",
    "text": "Rot Monstrosity 1 · Initiative: 15 d20 17 − 2"
+  },
+  {
+   "at": "2026-12-14T22:03:51.732Z",
+   "round": 1,
+   "turn": "Tenok",
+   "kind": "turn",
+   "text": "Round 1 · Tenok's turn"
+  },
+  {
+   "at": "2026-12-14T22:03:53.875Z",
+   "round": 1,
+   "turn": "Rot Monstrosity 1",
+   "kind": "turn",
+   "text": "Rot Monstrosity 1's turn"
   }
  ]
 }
