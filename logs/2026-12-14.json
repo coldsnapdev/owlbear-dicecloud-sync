@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "savedAt": "2026-12-14T22:17:29.571Z",
+ "savedAt": "2026-12-14T22:18:15.711Z",
  "entries": [
   {
    "at": "2026-12-14T21:58:53.885Z",
@@ -126,6 +126,20 @@
    "turn": "Rot Monstrosity 1",
    "kind": "roll",
    "text": "Rot Monstrosity 1 · Surge: 19 necrotic 5 + 4 + 6 + 4"
+  },
+  {
+   "at": "2026-12-14T22:17:59.003Z",
+   "round": 2,
+   "turn": "Rot Monstrosity 1",
+   "kind": "hp",
+   "text": "Tenok: 40 → 24/40 (Changed on their DiceCloud sheet)"
+  },
+  {
+   "at": "2026-12-14T22:18:00.710Z",
+   "round": 2,
+   "turn": "Rot Monstrosity 1",
+   "kind": "roll",
+   "text": "Rot Monstrosity 1 · Surge: 22 to hit d20 15 + 7hits Tenok AC 16"
   }
  ]
 }
