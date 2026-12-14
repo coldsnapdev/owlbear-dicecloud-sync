@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-14T22:26:21.684Z",
+ "savedAt": "2026-12-14T22:27:17.207Z",
  "tokens": {
   "8367561a-6dcc-4e83-a0ca-f90c3a66c604": [
    {
@@ -45,6 +45,12 @@
    {
     "key": "concentrating",
     "label": "Concentrating"
+   }
+  ],
+  "de55a2b0-1f47-4744-8211-69519e3e3208": [
+   {
+    "key": "dead",
+    "label": "Dead"
    }
   ]
  }
