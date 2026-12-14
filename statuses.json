@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-14T22:21:45.436Z",
+ "savedAt": "2026-12-14T22:26:21.684Z",
  "tokens": {
   "8367561a-6dcc-4e83-a0ca-f90c3a66c604": [
    {
@@ -39,6 +39,12 @@
    {
     "key": "custom:sleep",
     "label": "Sleep"
+   }
+  ],
+  "267fac38-3513-455a-8a59-84c8e286ad26": [
+   {
+    "key": "concentrating",
+    "label": "Concentrating"
    }
   ]
  }
