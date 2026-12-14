@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "savedAt": "2026-12-14T22:07:38.663Z",
+ "savedAt": "2026-12-14T22:08:20.404Z",
  "entries": [
   {
    "at": "2026-12-14T21:58:53.885Z",
@@ -70,6 +70,13 @@
    "turn": "Kal",
    "kind": "hp",
    "text": "Rot Monstrosity 1: 127 → 121/136 (Typed \"-6\")"
+  },
+  {
+   "at": "2026-12-14T22:08:05.399Z",
+   "round": 1,
+   "turn": "Kal",
+   "kind": "roll",
+   "text": "Rot Dreg 4 · Initiative: 3 d20 6 − 3"
   }
  ]
 }
