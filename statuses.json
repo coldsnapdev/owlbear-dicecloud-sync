@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-07T21:34:39.675Z",
+ "savedAt": "2026-12-14T22:21:45.436Z",
  "tokens": {
   "8367561a-6dcc-4e83-a0ca-f90c3a66c604": [
    {
@@ -33,6 +33,12 @@
    {
     "key": "dead",
     "label": "Dead"
+   }
+  ],
+  "b28ca1c1-6920-4a6d-aa13-3818986444b6": [
+   {
+    "key": "custom:sleep",
+    "label": "Sleep"
    }
   ]
  }
