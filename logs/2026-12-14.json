@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "savedAt": "2026-12-14T22:36:52.414Z",
+ "savedAt": "2026-12-14T22:38:36.771Z",
  "entries": [
   {
    "at": "2026-12-14T21:58:53.885Z",
@@ -301,6 +301,20 @@
    "turn": "Jenok",
    "kind": "roll",
    "text": "Rot Monstrosity 1 · Constitution save: 17 d20 8 + 9"
+  },
+  {
+   "at": "2026-12-14T22:38:17.373Z",
+   "round": 4,
+   "turn": "Tenok",
+   "kind": "turn",
+   "text": "Round 4 · Tenok's turn"
+  },
+  {
+   "at": "2026-12-14T22:38:21.757Z",
+   "round": 3,
+   "turn": "Jenok",
+   "kind": "turn",
+   "text": "Round 3 · Jenok's turn"
   }
  ]
 }
