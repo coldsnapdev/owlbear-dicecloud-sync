@@ -1,4 +1,12 @@
 {
- "savedAt": "2026-12-14T20:09:16.941Z",
- "combatants": []
+ "savedAt": "2026-12-14T21:57:00.134Z",
+ "combatants": [
+  {
+   "itemId": "b28ca1c1-6920-4a6d-aa13-3818986444b6",
+   "name": "Rot Monstrosity 1",
+   "realName": "Rot Monstrosity 1",
+   "initiative": 0,
+   "ac": 14
+  }
+ ]
 }
