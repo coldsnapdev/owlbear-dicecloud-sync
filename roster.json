@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-14T22:43:02.083Z",
+ "savedAt": "2026-12-14T22:43:11.180Z",
  "combatants": [
   {
    "itemId": "80016fa7-dc65-44c7-99d3-bf3267732b8a",
@@ -19,6 +19,13 @@
    "name": "Danzel",
    "initiative": 14,
    "ac": 17
+  },
+  {
+   "itemId": "b049f65a-5f93-41e2-a2dd-a8d576236f7d",
+   "name": "Rot Skulker",
+   "realName": "Rot Skulker",
+   "initiative": 14,
+   "ac": 10
   },
   {
    "itemId": "267fac38-3513-455a-8a59-84c8e286ad26",
@@ -44,13 +51,6 @@
    "realName": "Rot Dreg",
    "initiative": 3,
    "ac": 8
-  },
-  {
-   "itemId": "b049f65a-5f93-41e2-a2dd-a8d576236f7d",
-   "name": "Rot Skulker",
-   "realName": "Rot Skulker",
-   "initiative": 0,
-   "ac": 10
   }
  ]
 }
