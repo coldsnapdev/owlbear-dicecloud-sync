@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "savedAt": "2026-12-14T22:50:30.483Z",
+ "savedAt": "2026-12-14T22:53:58.919Z",
  "entries": [
   {
    "at": "2026-12-14T21:58:53.885Z",
@@ -462,6 +462,13 @@
    "turn": "Jenok",
    "kind": "turn",
    "text": "Jenok's turn"
+  },
+  {
+   "at": "2026-12-14T22:53:43.910Z",
+   "round": 5,
+   "turn": "Tenok",
+   "kind": "turn",
+   "text": "Round 5 · Tenok's turn"
   }
  ]
 }
