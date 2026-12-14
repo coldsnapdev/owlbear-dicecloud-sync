@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-14T21:57:00.134Z",
+ "savedAt": "2026-12-14T21:58:41.458Z",
  "combatants": [
   {
    "itemId": "b28ca1c1-6920-4a6d-aa13-3818986444b6",
@@ -7,6 +7,24 @@
    "realName": "Rot Monstrosity 1",
    "initiative": 0,
    "ac": 14
+  },
+  {
+   "itemId": "03a1c8df-1743-4efd-8dd5-4587684b2930",
+   "name": "Jenok",
+   "initiative": 0,
+   "ac": 15
+  },
+  {
+   "itemId": "19da09d9-c137-4ff7-89c7-8b7930a665b6",
+   "name": "Danzel",
+   "initiative": 0,
+   "ac": 17
+  },
+  {
+   "itemId": "f0da4bc6-2228-441c-9c08-98b452e754e8",
+   "name": "An",
+   "initiative": 0,
+   "ac": 17
   }
  ]
 }
