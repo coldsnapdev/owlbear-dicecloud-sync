@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-14T22:54:50.152Z",
+ "savedAt": "2026-12-15T09:41:53.514Z",
  "combatants": [
   {
    "itemId": "80016fa7-dc65-44c7-99d3-bf3267732b8a",
@@ -10,7 +10,6 @@
   {
    "itemId": "b28ca1c1-6920-4a6d-aa13-3818986444b6",
    "name": "Rot Monstrosity 1",
-   "realName": "Rot Monstrosity 1",
    "initiative": 15,
    "ac": 14
   },
@@ -23,7 +22,6 @@
   {
    "itemId": "b049f65a-5f93-41e2-a2dd-a8d576236f7d",
    "name": "Rot Skulker",
-   "realName": "Rot Skulker",
    "initiative": 14,
    "ac": 10
   },
@@ -48,9 +46,14 @@
   {
    "itemId": "de55a2b0-1f47-4744-8211-69519e3e3208",
    "name": "Rot Dreg",
-   "realName": "Rot Dreg",
    "initiative": 3,
    "ac": 8
+  },
+  {
+   "itemId": "6e115ce9-4f8e-4438-bc07-93f85d312fd3",
+   "name": "Rot Skulker 3",
+   "initiative": 0,
+   "ac": 10
   },
   {
    "itemId": "edcdedf1-27f6-4bb2-bba0-dd0eb15bbe35",
@@ -61,12 +64,6 @@
   {
    "itemId": "1e460fdc-8344-4d99-b81f-4021531c70fd",
    "name": "Rot Skulker 4",
-   "initiative": 0,
-   "ac": 10
-  },
-  {
-   "itemId": "6e115ce9-4f8e-4438-bc07-93f85d312fd3",
-   "name": "Rot Skulker 3",
    "initiative": 0,
    "ac": 10
   }
