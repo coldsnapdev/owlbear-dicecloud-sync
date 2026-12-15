@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-15T09:49:46.229Z",
+ "savedAt": "2026-12-15T09:49:49.840Z",
  "combatants": [
   {
    "itemId": "80016fa7-dc65-44c7-99d3-bf3267732b8a",
@@ -48,6 +48,12 @@
    "name": "Rot Dreg",
    "initiative": 3,
    "ac": 8
+  },
+  {
+   "itemId": "b3fe671e-a5dd-4f3b-8859-94069f7609e2",
+   "name": "Rot Skulker 2",
+   "initiative": 0,
+   "ac": 10
   },
   {
    "itemId": "9e46adb0-620c-4aa7-b769-e9b53bec6149",
