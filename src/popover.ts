@@ -1,7 +1,7 @@
 import { BUILD, BUILD_NOTE } from "./build";
 import { liveBuild, refreshPages, REFRESH_CHANNEL } from "./refresh";
 import { LINK_STATUS_KEY, LIVE_STATUS_KEY, RELAY_STATUS_KEY } from "./live";
-import { applyDisplayName, clearMatch, linkedPerson, linkTokens, loadCast, NAMER_KEY, setHidden, type NamerData } from "./cast";
+import { applyDisplayName, baseName, clearMatch, genericNames, hideFor, linkedPerson, linkTokens, loadCast, NAMER_KEY, setHidden, type NamerData } from "./cast";
 import { CARD_CHANNEL, CARD_KEY, type CardMeta } from "./cardShared";
 import { FX_OFF_KEY, FX_PREVIEW_KEY } from "./fxShared";
 import { CLOCK_HIDE_KEY } from "./clock";
@@ -237,6 +237,7 @@ document.getElementById("names-setup")!.addEventListener("click", async () => {
   try {
     const items = await namesTargets();
     const { people } = await loadCast(true);
+    const generic = await genericNames();
     let linked = 0;
     const unsure: string[] = [];
     for (const it of items) {
@@ -244,12 +245,13 @@ document.getElementById("names-setup")!.addEventListener("click", async () => {
       const known = linkedPerson(people, it);
       // already linked and set up: leave it; set up by the old Namer as a "Stranger": try again
       if (d && known && !d.placeholder.startsWith("Stranger")) continue;
+      if (!known && generic.has(baseName(it.name))) continue; // a creature, not a person
       const p = known ?? clearMatch(people, d?.realName ?? it.name);
       if (!p) {
         unsure.push(d?.realName ?? it.name);
         continue;
       }
-      await linkTokens([it.id], p, d ? d.hidden : true);
+      await linkTokens([it.id], p, await hideFor(p));
       linked++;
     }
     namesSay(`${linked ? `Set up ${linked}.` : "Nothing new to set up."}${unsure.length ? ` Not sure who these are (right-click → This is…): ${[...new Set(unsure)].join(", ")}` : ""}`, unsure.length ? "" : "ok");

@@ -1,6 +1,6 @@
 // "This is…": link the selected token(s) to someone in the cast, or make someone new.
 import OBR, { type Item } from "@owlbear-rodeo/sdk";
-import { addExtra, CAST_LINK_KEY, linkedPerson, linkTokens, loadCast, NAMER_KEY, search, slug, suggestSurname, type NamerData, type Person } from "./cast";
+import { addExtra, CAST_LINK_KEY, getKnown, linkedPerson, linkTokens, loadCast, NAMER_KEY, search, setKnown, slug, suggestSurname, type NamerData, type Person } from "./cast";
 import { applyStatBlock } from "./combat";
 import { FORGE_KEYS } from "./forge";
 import { getGitHubToken, loadBestiary, type BestiaryEntry } from "./mailbox";
@@ -13,6 +13,11 @@ const ids = (new URLSearchParams(location.search).get("items") ?? "").split(",")
 let people: Person[] = [];
 let blocks: BestiaryEntry[] = [];
 let chosen: Person | undefined;
+let known: Record<string, boolean> = {};
+// the hide box follows what the party knows about whoever is chosen
+function syncHide() {
+  if (chosen && chosen.id in known) ($("hide") as HTMLInputElement).checked = !known[chosen.id];
+}
 
 OBR.onReady(async () => {
   const items: Item[] = ids.length ? await OBR.scene.items.getItems(ids) : [];
@@ -22,13 +27,15 @@ OBR.onReady(async () => {
   const d = first?.metadata[NAMER_KEY] as NamerData | undefined;
   if (d) ($("hide") as HTMLInputElement).checked = d.hidden;
   const token = getGitHubToken();
-  const [cast, best] = await Promise.all([loadCast(true), loadBestiary(token).catch(() => [])]);
+  const [cast, best, k] = await Promise.all([loadCast(true), loadBestiary(token).catch(() => []), getKnown()]);
+  known = k;
   people = cast.people;
   blocks = [...best].sort((a, b) => a.name.localeCompare(b.name));
   ($("n-block") as HTMLSelectElement).innerHTML =
     `<option value="">No stat block</option>` + blocks.map((b) => `<option value="${esc(b.id)}">${esc(b.name)}${b.cr !== undefined && !/\bCR\b/.test(b.name) ? ` (CR ${b.cr})` : ""}</option>`).join("");
   const q = $("q") as HTMLInputElement;
   chosen = first ? linkedPerson(people, first) : undefined;
+  syncHide();
   q.value = chosen ? chosen.name : (real || first?.name || "").replace(/\s*\d+$/, "");
   render();
   q.focus();
@@ -73,7 +80,10 @@ $("q").addEventListener("input", () => {
 $("q").addEventListener("keydown", (e) => {
   if (e.key === "Enter") {
     const top = search(people, ($("q") as HTMLInputElement).value)[0];
-    if (!chosen && top) chosen = top;
+    if (!chosen && top) {
+      chosen = top;
+      syncHide();
+    }
     if (chosen) void finish();
   }
   if (e.key === "Escape") void OBR.modal.close(PICKER_ID);
@@ -83,6 +93,7 @@ $("list").addEventListener("click", (e) => {
   if (!row) return;
   chosen = people.find((p) => p.id === row.dataset.id);
   ($("new") as HTMLDetailsElement).open = false;
+  syncHide();
   render();
 });
 $("list").addEventListener("dblclick", (e) => {
@@ -128,6 +139,7 @@ async function finish() {
     }
     const hide = ($("hide") as HTMLInputElement).checked;
     await linkTokens(ids, person, hide);
+    await setKnown({ [person.id]: !hide });
     // a token with no stats yet gets the person's stat block (at full HP); one that already
     // has stats keeps them: the panel shows the person's block and can apply it
     const entry = person.statBlock ? blocks.find((b) => b.id === person!.statBlock) : undefined;

@@ -6,12 +6,13 @@
 // com.abelon.namer/data), so tokens set up with the old Namer carry straight on.
 import OBR, { type Item } from "@owlbear-rodeo/sdk";
 import { FORGE_KEYS } from "./forge";
-import { BRANCH, REPO, encode, getGitHubToken, headers, readJson } from "./mailbox";
+import { BRANCH, REPO, encode, getGitHubToken, headers, loadBestiary, readJson } from "./mailbox";
 
 export const CAST_LINK_KEY = "com.abelon.cast/id";
 export const NAMER_KEY = "com.abelon.namer/data";
 const NAMER_CHARACTERS_KEY = "com.abelon.namer/characters"; // the old Namer's room list
 const EXTRA_KEY = "com.abelon.cast/extra"; // people made in Owlbear, not yet in cast.json
+const KNOWN_KEY = "com.abelon.cast/known"; // person id -> does the party know their name
 
 export interface Person {
   id: string;
@@ -178,7 +179,99 @@ export async function setHidden(ids: string[], hidden: boolean) {
       applyDisplayName(it, hidden ? d.placeholder : d.realName);
     }
   });
+  // hiding or revealing a name is a statement about the person, not just this token
+  const [{ people }, items] = await Promise.all([loadCast(), OBR.scene.items.getItems(ids)]);
+  const change: Record<string, boolean> = {};
+  for (const it of items) {
+    const p = linkedPerson(people, it);
+    if (p) change[p.id] = !hidden;
+  }
+  if (Object.keys(change).length) await setKnown(change);
 }
+
+// --- Who the party knows ------------------------------------------------------------------
+// One answer per person, kept in the room: revealing a name anywhere reveals it on every token
+// of that person, in every scene, from then on; hiding it does the reverse. Mirrored to the
+// combat mailbox so the manual's Cast page can show it.
+export async function getKnown(): Promise<Record<string, boolean>> {
+  const v = (await OBR.room.getMetadata())[KNOWN_KEY];
+  return v && typeof v === "object" ? (v as Record<string, boolean>) : {};
+}
+export async function setKnown(change: Record<string, boolean>) {
+  const known = await getKnown();
+  if (Object.entries(change).every(([k, v]) => known[k] === v)) return;
+  await OBR.room.setMetadata({ [KNOWN_KEY]: { ...known, ...change } });
+  mirrorKnown().catch((e) => console.warn("[abelon] couldn't mirror who the party knows", e));
+}
+const KNOWN_URL = `https://api.github.com/repos/${REPO}/contents/cast-known.json`;
+export async function mirrorKnown() {
+  const token = getGitHubToken();
+  if (!token) return;
+  const [known, { people }] = await Promise.all([getKnown(), loadCast()]);
+  const list = people.filter((p) => p.id in known).map((p) => ({ id: p.id, name: p.name, known: known[p.id] })).sort((a, b) => a.name.localeCompare(b.name));
+  const current = await readJson<{ people: unknown[] }>(`${KNOWN_URL}?ref=${BRANCH}`, token);
+  if (current && JSON.stringify(current.data.people) === JSON.stringify(list)) return;
+  const body = JSON.stringify({ savedAt: new Date().toISOString(), people: list }, null, 1) + "\n";
+  const r = await fetch(KNOWN_URL, {
+    method: "PUT",
+    headers: { ...headers(token), "Content-Type": "application/json" },
+    body: JSON.stringify({ message: "Who the party knows, for the Cast page", branch: BRANCH, content: encode(body), ...(current ? { sha: current.sha } : {}) }),
+  });
+  if (!r.ok) throw new Error(`save ${r.status}`);
+}
+/** Should a new token of this person hide their name? Only if the party doesn't know them. */
+export async function hideFor(p: Person): Promise<boolean> {
+  return (await getKnown())[p.id] !== true;
+}
+/**
+ * Make every linked token in the scene match what the party knows. A person nobody has decided
+ * about yet, already showing their real name somewhere, counts as known (how it was before).
+ */
+export async function enforceKnown(skip: Set<string>): Promise<boolean> {
+  const [items, known, { people }] = await Promise.all([OBR.scene.items.getItems((i) => i.layer === "CHARACTER"), getKnown(), loadCast()]);
+  const seed: Record<string, boolean> = {};
+  const flip: Record<string, boolean> = {};
+  for (const it of items) {
+    if (skip.has(it.id)) continue;
+    const d = it.metadata[NAMER_KEY] as NamerData | undefined;
+    if (!d) continue;
+    const p = linkedPerson(people, it);
+    if (!p) continue;
+    const k = known[p.id];
+    if (k === undefined) {
+      if (!d.hidden) seed[p.id] = true;
+      continue;
+    }
+    if (k === d.hidden) flip[it.id] = !k; // known but hidden, or unknown but shown
+  }
+  if (Object.keys(seed).length) await setKnown(seed);
+  const ids = Object.keys(flip);
+  if (!ids.length) return false;
+  await OBR.scene.items.updateItems(ids, (its) => {
+    for (const it of its) {
+      const d = it.metadata[NAMER_KEY] as NamerData | undefined;
+      if (!d) continue;
+      it.metadata[NAMER_KEY] = { ...d, hidden: flip[it.id] };
+      applyDisplayName(it, flip[it.id] ? d.placeholder : d.realName);
+    }
+  });
+  return true;
+}
+
+// --- Creatures ----------------------------------------------------------------------------
+// Names of the bestiary's creatures and generic blocks ("Rot Skulker", "Commoner (CR 1)") that
+// aren't people. A token called "Rot Dreg 3" is a creature: never disguised, never "missing
+// from the cast".
+let generics: { at: number; names: Set<string> } | undefined;
+export async function genericNames(): Promise<Set<string>> {
+  if (generics && Date.now() - generics.at < 300_000) return generics.names;
+  const [best, cast] = await Promise.all([loadBestiary(getGitHubToken()).catch(() => []), loadCast().catch(() => ({ people: [] as Person[], generics: [] as string[] }))]);
+  const people = new Set(cast.people.map((p) => p.name.toLowerCase()));
+  const names = new Set(best.filter((b) => !people.has(b.name.toLowerCase())).map((b) => b.name.toLowerCase()));
+  generics = { at: Date.now(), names };
+  return names;
+}
+export const baseName = (n: string) => n.replace(/\s*\d+$/, "").trim().toLowerCase();
 
 // --- Inventing a surname ------------------------------------------------------------------
 // Short, worn, Abelon-sounding; checked against the whole cast so a full name never repeats.

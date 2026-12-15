@@ -3,8 +3,7 @@
 // GM's own screen shows.
 import OBR, { buildLabel, type Item } from "@owlbear-rodeo/sdk";
 import { BUILD } from "./build";
-import { applyDisplayName, clearMatch, linkedPerson, linkTokens, loadCast, mirrorExtras, NAMER_KEY, nextPlaceholder, search, setHidden, type NamerData, type Person } from "./cast";
-import { getGitHubToken, loadBestiary } from "./mailbox";
+import { applyDisplayName, baseName, CAST_LINK_KEY, clearMatch, enforceKnown, genericNames, hideFor, linkedPerson, linkTokens, loadCast, mirrorExtras, mirrorKnown, NAMER_KEY, nextPlaceholder, search, setHidden, setKnown, type NamerData, type Person } from "./cast";
 import { getMappings } from "./config";
 import { PICKER_ID } from "./castPicker.ids";
 
@@ -38,8 +37,10 @@ function menus() {
       const unsure: Item[] = [];
       for (const it of rest) {
         const p = clearMatch(people, it.name);
-        if (p) await linkTokens([it.id], p, true);
-        else unsure.push(it);
+        if (p) {
+          await linkTokens([it.id], p, true);
+          await setKnown({ [p.id]: false });
+        } else unsure.push(it);
       }
       if (unsure.length) await openPicker(unsure.map((i) => i.id));
     },
@@ -49,18 +50,6 @@ function menus() {
     icons: [{ icon, label: "Reveal name", filter: { roles: ["GM"], every: [{ key: ["metadata", NAMER_KEY, "hidden"], value: true }] } }],
     onClick: (ctx) => setHidden(ctx.items.map((i) => i.id), false),
   });
-}
-
-// names of the bestiary's creatures and generic blocks ("Rot Skulker", "Commoner (CR 1)"), so a
-// "Rot Skulker 4" token isn't flagged as someone missing from the cast
-let generics: { at: number; names: Set<string> } | undefined;
-async function genericNames(): Promise<Set<string>> {
-  if (generics && Date.now() - generics.at < 300_000) return generics.names;
-  const [best, cast] = await Promise.all([loadBestiary(getGitHubToken()).catch(() => []), loadCast().catch(() => ({ people: [] as Person[], generics: [] as string[] }))]);
-  const people = new Set(cast.people.map((p) => p.name.toLowerCase()));
-  const names = new Set(best.filter((b) => !people.has(b.name.toLowerCase())).map((b) => b.name.toLowerCase()));
-  generics = { at: Date.now(), names };
-  return names;
 }
 
 // --- The GM's real-name tags ---------------------------------------------------------------
@@ -97,6 +86,29 @@ async function drawTags() {
       );
       return; // the item change re-runs the tags
     }
+    // a creature ("Rot Dreg 3") is never disguised: one carrying a Namer disguise (a copy of a
+    // token that once was someone) gets its creature name back and loses the link
+    const creatures = items.filter((i) => {
+      if (party.has(i.id) || !(i.metadata[NAMER_KEY] || i.metadata[CAST_LINK_KEY])) return false;
+      const d = i.metadata[NAMER_KEY] as NamerData | undefined;
+      return generic.has(baseName(i.name)) || (!!d?.realName && generic.has(baseName(d.realName)));
+    });
+    if (creatures.length) {
+      await OBR.scene.items.updateItems(
+        creatures.map((i) => i.id),
+        (its) => {
+          for (const x of its) {
+            const d = x.metadata[NAMER_KEY] as NamerData | undefined;
+            delete x.metadata[NAMER_KEY];
+            delete x.metadata[CAST_LINK_KEY];
+            if (!generic.has(baseName(x.name)) && d?.realName) applyDisplayName(x, d.realName);
+          }
+        },
+      );
+      return;
+    }
+    // every token of a person the party knows shows their name; everyone else stays hidden
+    if (await enforceKnown(party)) return;
     const tags: { t: Item; text: string; unsure: boolean }[] = [];
     for (const i of items) {
       if (party.has(i.id)) continue; // party members are never in the cast
@@ -175,6 +187,8 @@ async function autoLink() {
     const items = await OBR.scene.items.getItems((i) => i.layer === "CHARACTER");
     const changed: Item[] = [];
     const copies: Item[] = [];
+    const creatureCopies: Item[] = [];
+    const generic = await genericNames();
     for (const it of items) {
       const before = seenNames.get(it.id);
       seenNames.set(it.id, it.name);
@@ -183,6 +197,11 @@ async function autoLink() {
       // a copy of a disguised token arrives with the same placeholder: give it the next number
       if (before === undefined && d && items.some((o) => o.id !== it.id && (o.metadata[NAMER_KEY] as NamerData | undefined)?.placeholder === d.placeholder)) {
         copies.push(it);
+        continue;
+      }
+      // a copy of a creature ("Rot Dreg 1" pasted again) gets the next free number
+      if (before === undefined && !d && generic.has(baseName(it.name)) && items.some((o) => o.id !== it.id && o.name === it.name)) {
+        creatureCopies.push(it);
         continue;
       }
       // our own name changes (to the placeholder or back to the real name) aren't renames
@@ -202,6 +221,17 @@ async function autoLink() {
         }
       });
     }
+    for (const it of creatureCopies) {
+      const base = it.name.replace(/\s*\d+$/, "").trim();
+      const all = await OBR.scene.items.getItems((i) => i.layer === "CHARACTER");
+      const used = new Set(all.filter((o) => o.id !== it.id && baseName(o.name) === base.toLowerCase()).map((o) => Number(o.name.match(/(\d+)$/)?.[1] ?? 1)));
+      let n = 1;
+      while (used.has(n)) n++;
+      seenNames.set(it.id, `${base} ${n}`);
+      await OBR.scene.items.updateItems([it.id], (its) => {
+        for (const x of its) applyDisplayName(x, `${base} ${n}`);
+      });
+    }
     if (!changed.length) return;
     const party = new Set((await getMappings()).map((m) => m.itemId));
     const { people } = await loadCast();
@@ -209,8 +239,7 @@ async function autoLink() {
       if (party.has(it.id)) continue;
       const p = clearMatch(people, it.name);
       if (!p) continue;
-      const d = it.metadata[NAMER_KEY] as NamerData | undefined;
-      await linkTokens([it.id], p, true);
+      await linkTokens([it.id], p, await hideFor(p));
     }
   } catch (err) {
     console.warn("[abelon] linking tokens as you go:", err);
@@ -239,6 +268,7 @@ export async function startCastHost() {
     if (!listening) {
       listening = true;
       OBR.scene.items.onChange(soon);
+      OBR.room.onMetadataChange(soon); // who the party knows changed somewhere else
     }
     soon();
   };
@@ -251,4 +281,5 @@ export async function startCastHost() {
   void hook();
   // anyone carried over from the old Namer's room list shows up on the manual's Cast page
   mirrorExtras().catch(() => {});
+  mirrorKnown().catch(() => {});
 }
