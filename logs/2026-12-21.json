@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T21:51:59.466Z",
+ "savedAt": "2026-12-21T21:53:09.539Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -519,6 +519,55 @@
    "turn": "Rot Skulker 9",
    "kind": "turn",
    "text": "Rot Skulker 9's turn"
+  },
+  {
+   "at": "2026-12-21T21:52:05.854Z",
+   "round": 8,
+   "turn": "Rot Skulker 9",
+   "kind": "roll",
+   "text": "Rot Skulker 9 · Lunge: 10 to hit d20 9 + 1misses Jenok AC 15"
+  },
+  {
+   "at": "2026-12-21T21:52:18.257Z",
+   "round": 8,
+   "turn": "Rot Dreg 3",
+   "kind": "turn",
+   "text": "Rot Dreg 3's turn"
+  },
+  {
+   "at": "2026-12-21T21:52:23.244Z",
+   "round": 8,
+   "turn": "Rot Monstrosity 1",
+   "kind": "turn",
+   "text": "Rot Monstrosity 1's turn"
+  },
+  {
+   "at": "2026-12-21T21:52:24.833Z",
+   "round": 8,
+   "turn": "Danzel",
+   "kind": "turn",
+   "text": "Danzel's turn"
+  },
+  {
+   "at": "2026-12-21T21:52:37.757Z",
+   "round": 8,
+   "turn": "Rot Skulker 10",
+   "kind": "turn",
+   "text": "Rot Skulker 10's turn"
+  },
+  {
+   "at": "2026-12-21T21:52:46.055Z",
+   "round": 8,
+   "turn": "Rot Skulker 10",
+   "kind": "roll",
+   "text": "Rot Skulker 10 · Lunge: 21 to hit d20 20 + 1 Natural 20!hits Jenok AC 15"
+  },
+  {
+   "at": "2026-12-21T21:52:54.538Z",
+   "round": 8,
+   "turn": "Rot Skulker 10",
+   "kind": "roll",
+   "text": "Rot Skulker 10 · Lunge: 7 necrotic 4 + 2 + 1 Critical: dice doubled"
   }
  ]
 }
