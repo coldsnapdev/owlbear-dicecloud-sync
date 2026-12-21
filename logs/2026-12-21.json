@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T22:34:20.646Z",
+ "savedAt": "2026-12-21T23:02:34.465Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -1133,6 +1133,18 @@
    "round": 11,
    "kind": "turn",
    "text": "Combat ended"
+  },
+  {
+   "at": "2026-12-21T23:02:19.455Z",
+   "round": 0,
+   "kind": "fallen",
+   "text": "Aldous Vey: dead"
+  },
+  {
+   "at": "2026-12-21T23:02:19.456Z",
+   "round": 0,
+   "kind": "status",
+   "text": "Aldous Vey: + Dead"
   }
  ]
 }
