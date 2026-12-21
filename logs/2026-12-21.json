@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T22:26:38.026Z",
+ "savedAt": "2026-12-21T22:28:28.773Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -1015,6 +1015,34 @@
    "turn": "An",
    "kind": "turn",
    "text": "An's turn"
+  },
+  {
+   "at": "2026-12-21T22:27:44.169Z",
+   "round": 10,
+   "turn": "An",
+   "kind": "status",
+   "text": "Danzel: + Blessed"
+  },
+  {
+   "at": "2026-12-21T22:27:51.969Z",
+   "round": 10,
+   "turn": "An",
+   "kind": "status",
+   "text": "Tenok: + Blessed"
+  },
+  {
+   "at": "2026-12-21T22:28:02.665Z",
+   "round": 10,
+   "turn": "An",
+   "kind": "status",
+   "text": "Jenok: + Blessed"
+  },
+  {
+   "at": "2026-12-21T22:28:13.759Z",
+   "round": 10,
+   "turn": "Rot Skulker 6",
+   "kind": "turn",
+   "text": "Rot Skulker 6's turn"
   }
  ]
 }
