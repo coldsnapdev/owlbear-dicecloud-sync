@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T21:20:25.160Z",
+ "savedAt": "2026-12-21T21:20:57.452Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -71,6 +71,20 @@
    "turn": "Rot Skulker 3",
    "kind": "hp",
    "text": "Jenok: 43 → 36/53 (Changed on their DiceCloud sheet)"
+  },
+  {
+   "at": "2026-12-21T21:20:31.496Z",
+   "round": 5,
+   "turn": "Rot Skulker 5",
+   "kind": "turn",
+   "text": "Rot Skulker 5's turn"
+  },
+  {
+   "at": "2026-12-21T21:20:42.444Z",
+   "round": 5,
+   "turn": "Rot Skulker 5",
+   "kind": "roll",
+   "text": "Rot Skulker 5 · Lunge: 14 to hit d20 13 + 1misses Jenok AC 15"
   }
  ]
 }
