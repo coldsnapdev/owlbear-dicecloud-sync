@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T21:29:52.823Z",
+ "savedAt": "2026-12-21T21:30:52.556Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -232,6 +232,41 @@
    "turn": "Rot Skulker 3",
    "kind": "roll",
    "text": "Dice · 1d4+1: 5 4 + 1"
+  },
+  {
+   "at": "2026-12-21T21:30:29.488Z",
+   "round": 6,
+   "turn": "Rot Skulker 3",
+   "kind": "roll",
+   "text": "Rot Skulker 11 · Initiative: 3 d20 4 − 1"
+  },
+  {
+   "at": "2026-12-21T21:30:30.912Z",
+   "round": 6,
+   "turn": "Rot Skulker 3",
+   "kind": "roll",
+   "text": "Rot Skulker 9 · Initiative: 19 d20 20 − 1"
+  },
+  {
+   "at": "2026-12-21T21:30:32.179Z",
+   "round": 6,
+   "turn": "Rot Skulker 3",
+   "kind": "roll",
+   "text": "Rot Skulker 7 · Initiative: 7 d20 8 − 1"
+  },
+  {
+   "at": "2026-12-21T21:30:35.990Z",
+   "round": 6,
+   "turn": "Rot Skulker 3",
+   "kind": "roll",
+   "text": "Rot Skulker 10 · Initiative: 10 d20 11 − 1"
+  },
+  {
+   "at": "2026-12-21T21:30:37.543Z",
+   "round": 6,
+   "turn": "Rot Skulker 3",
+   "kind": "roll",
+   "text": "Rot Skulker 8 · Initiative: 2 d20 3 − 1"
   }
  ]
 }
