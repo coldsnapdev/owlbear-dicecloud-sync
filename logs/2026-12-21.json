@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T22:32:53.711Z",
+ "savedAt": "2026-12-21T22:33:19.684Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -1106,6 +1106,27 @@
    "turn": "Tenok",
    "kind": "hp",
    "text": "Rot Monstrosity 1: 19 → 7/136 (Typed \"-12\")"
+  },
+  {
+   "at": "2026-12-21T22:33:02.549Z",
+   "round": 11,
+   "turn": "Tenok",
+   "kind": "hp",
+   "text": "Rot Monstrosity 1: 7 → 0/136 (Typed \"0\")"
+  },
+  {
+   "at": "2026-12-21T22:33:04.676Z",
+   "round": 11,
+   "turn": "Tenok",
+   "kind": "fallen",
+   "text": "Rot Monstrosity 1: dead"
+  },
+  {
+   "at": "2026-12-21T22:33:04.676Z",
+   "round": 11,
+   "turn": "Tenok",
+   "kind": "status",
+   "text": "Rot Monstrosity 1: + Dead"
   }
  ]
 }
