@@ -42,8 +42,9 @@ export async function veilState(): Promise<VeilState> {
   const room = await OBR.room.getMetadata();
   const opensOnBlack = !room[OPEN_SHOWN_KEY];
   if (!(await OBR.scene.isReady())) return { held: true, opensOnBlack };
-  const sceneId = (await OBR.scene.getMetadata())[SCENE_ID_KEY] as string | undefined;
-  return { held: heldFor(sceneId, room[SHOWN_KEY] as Shown | undefined, opensOnBlack), opensOnBlack, sceneId };
+  const scene = await OBR.scene.getMetadata();
+  const sceneId = scene[SCENE_ID_KEY] as string | undefined;
+  return { held: heldFor(sceneId, shownRec(scene, room), opensOnBlack), opensOnBlack, sceneId };
 }
 
 /** the current scene's id, giving it one if it hasn't got one yet */
@@ -56,13 +57,21 @@ export async function sceneId(): Promise<string> {
   return id;
 }
 
+/** the GM's choice: kept on the scene (the room's storage can fill up), older rooms on the room */
+export function shownRec(scene: Record<string, unknown>, room: Record<string, unknown>): Shown | undefined {
+  return (scene[SHOWN_KEY] ?? room[SHOWN_KEY]) as Shown | undefined;
+}
+
 /** show (true) or hide (false) the current scene from players */
 export async function setShown(shown: boolean) {
   const id = await sceneId();
-  await OBR.room.setMetadata({ [SHOWN_KEY]: { scene: id, shown, at: Date.now() } satisfies Shown });
+  await OBR.scene.setMetadata({ [SHOWN_KEY]: { scene: id, shown, at: Date.now() } satisfies Shown });
 }
 
 /** forget the GM's choice for the scene, so the room's default applies again */
 export async function clearShown() {
-  await OBR.room.setMetadata({ [SHOWN_KEY]: undefined });
+  await OBR.scene.setMetadata({ [SHOWN_KEY]: undefined });
+  try {
+    await OBR.room.setMetadata({ [SHOWN_KEY]: undefined });
+  } catch { /* room storage full */ }
 }

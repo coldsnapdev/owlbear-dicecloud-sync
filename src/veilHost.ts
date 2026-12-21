@@ -9,7 +9,7 @@ import { BUILD } from "./build";
 import { CARD_KEY, subtitleFor, type CardMeta } from "./cardShared";
 import { playCard } from "./cardHost";
 import { CLOCK_KEY, validClock } from "./clock";
-import { clearShown, heldFor, OPEN_SHOWN_KEY, SCENE_ID_KEY, SHOWN_KEY, VEIL_HELLO, VEIL_ID, VEIL_LIFT, type Shown, type VeilMsg } from "./veilShared";
+import { clearShown, heldFor, shownRec, OPEN_SHOWN_KEY, SCENE_ID_KEY, SHOWN_KEY, VEIL_HELLO, VEIL_ID, VEIL_LIFT, type Shown, type VeilMsg } from "./veilShared";
 
 const STALE = 6 * 3600e3; // a choice older than this belongs to an earlier session
 const LAST = "abelon.veil.last";
@@ -99,7 +99,7 @@ async function loaded() {
     await OBR.scene.setMetadata({ [SCENE_ID_KEY]: id });
     scene = await OBR.scene.getMetadata();
   }
-  const r = (await OBR.room.getMetadata())[SHOWN_KEY] as Shown | undefined;
+  const r = shownRec(scene, await OBR.room.getMetadata());
   const prev = getLast();
   const switched = !!prev && !!id && prev !== id;
   const stale = !!r && Date.now() - r.at > STALE;
@@ -123,7 +123,7 @@ async function evaluate() {
   const id = scene[SCENE_ID_KEY] as string | undefined;
   if (id && !getLast()) setLast(id);
   const opensOnBlack = !room[OPEN_SHOWN_KEY];
-  let r = room[SHOWN_KEY] as Shown | undefined;
+  let r = shownRec(scene, room);
   if (r && id && r.scene === id && needFresh) {
     if (r.at !== atLoad) needFresh = false; // a choice made since this scene loaded
     else r = undefined; // left over from an earlier visit

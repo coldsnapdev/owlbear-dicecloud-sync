@@ -177,8 +177,12 @@ veilBtn.addEventListener("click", async () => {
   veilBtn.disabled = true;
   try {
     await setShown((await veilState()).held);
-  } finally {
     setTimeout(showVeil, 150);
+  } catch (e) {
+    const st = document.getElementById("veil-status")!;
+    st.textContent = "Couldn't save: " + String((e as Error)?.message ?? e);
+    st.className = "status error";
+    veilBtn.disabled = false;
   }
 });
 veilOn.addEventListener("change", async () => {
