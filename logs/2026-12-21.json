@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T21:58:46.486Z",
+ "savedAt": "2026-12-21T21:59:36.077Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -659,6 +659,34 @@
    "turn": "Jenok",
    "kind": "roll",
    "text": "Rot Skulker 9 · Lunge: 7 necrotic 6 + 1"
+  },
+  {
+   "at": "2026-12-21T21:59:04.674Z",
+   "round": 8,
+   "turn": "Jenok",
+   "kind": "roll",
+   "text": "Rot Skulker 11 · Lunge: 16 to hit d20 15 + 1"
+  },
+  {
+   "at": "2026-12-21T21:59:05.613Z",
+   "round": 8,
+   "turn": "Jenok",
+   "kind": "hp",
+   "text": "Jenok: 29 → 22/53 (Changed on their DiceCloud sheet)"
+  },
+  {
+   "at": "2026-12-21T21:59:09.834Z",
+   "round": 8,
+   "turn": "Jenok",
+   "kind": "roll",
+   "text": "Rot Skulker 11 · Lunge: 6 necrotic 5 + 1"
+  },
+  {
+   "at": "2026-12-21T21:59:21.072Z",
+   "round": 8,
+   "turn": "Jenok",
+   "kind": "hp",
+   "text": "Jenok: 22 → 16/53 (Changed on their DiceCloud sheet)"
   }
  ]
 }
