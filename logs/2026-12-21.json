@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T22:22:06.903Z",
+ "savedAt": "2026-12-21T22:22:22.768Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -980,6 +980,13 @@
    "turn": "Danzel",
    "kind": "status",
    "text": "Rot Dreg 5: + Dead"
+  },
+  {
+   "at": "2026-12-21T22:22:07.762Z",
+   "round": 10,
+   "turn": "Kal",
+   "kind": "turn",
+   "text": "Kal's turn"
   }
  ]
 }
