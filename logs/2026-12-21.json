@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T22:03:43.797Z",
+ "savedAt": "2026-12-21T22:04:54.397Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -757,6 +757,27 @@
    "turn": "Rot Monstrosity 1",
    "kind": "turn",
    "text": "Rot Monstrosity 1's turn"
+  },
+  {
+   "at": "2026-12-21T22:04:19.834Z",
+   "round": 9,
+   "turn": "Rot Monstrosity 1",
+   "kind": "roll",
+   "text": "Rot Monstrosity 1 · Surge: 9 to hit d20 2 + 7misses Jenok AC 14"
+  },
+  {
+   "at": "2026-12-21T22:04:27.994Z",
+   "round": 9,
+   "turn": "Rot Monstrosity 1",
+   "kind": "roll",
+   "text": "Rot Monstrosity 1 · Surge: 10 to hit d20 3 + 7misses Jenok AC 14"
+  },
+  {
+   "at": "2026-12-21T22:04:39.383Z",
+   "round": 9,
+   "turn": "Danzel",
+   "kind": "turn",
+   "text": "Danzel's turn"
   }
  ]
 }
