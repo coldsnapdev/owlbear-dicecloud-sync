@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T21:58:14.655Z",
+ "savedAt": "2026-12-21T21:58:46.486Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -638,6 +638,27 @@
    "turn": "Jenok",
    "kind": "hp",
    "text": "Rot Skulker 9: 18 → 11/18 (Typed \"-7\")"
+  },
+  {
+   "at": "2026-12-21T21:58:15.811Z",
+   "round": 8,
+   "turn": "Jenok",
+   "kind": "hp",
+   "text": "Rot Skulker 11: 18 → 17/18 (Typed \"-1\")"
+  },
+  {
+   "at": "2026-12-21T21:58:27.495Z",
+   "round": 8,
+   "turn": "Jenok",
+   "kind": "roll",
+   "text": "Rot Skulker 9 · Lunge: 19 to hit d20 18 + 1"
+  },
+  {
+   "at": "2026-12-21T21:58:31.485Z",
+   "round": 8,
+   "turn": "Jenok",
+   "kind": "roll",
+   "text": "Rot Skulker 9 · Lunge: 7 necrotic 6 + 1"
   }
  ]
 }
