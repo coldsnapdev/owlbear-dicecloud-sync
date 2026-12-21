@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T21:19:51.375Z",
+ "savedAt": "2026-12-21T21:20:25.160Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -64,6 +64,13 @@
    "turn": "Rot Skulker 3",
    "kind": "roll",
    "text": "Rot Skulker 3 · Lunge: 7 necrotic 6 + 1"
+  },
+  {
+   "at": "2026-12-21T21:20:10.148Z",
+   "round": 5,
+   "turn": "Rot Skulker 3",
+   "kind": "hp",
+   "text": "Jenok: 43 → 36/53 (Changed on their DiceCloud sheet)"
   }
  ]
 }
