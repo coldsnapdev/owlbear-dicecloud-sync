@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T21:47:13.880Z",
+ "savedAt": "2026-12-21T21:48:01.815Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -477,6 +477,13 @@
    "turn": "Rot Skulker 4",
    "kind": "hp",
    "text": "Rot Dreg 3: 6 → 3/6 (Typed \"3\")"
+  },
+  {
+   "at": "2026-12-21T21:47:46.813Z",
+   "round": 7,
+   "turn": "Rot Skulker 8",
+   "kind": "turn",
+   "text": "Rot Skulker 8's turn"
   }
  ]
 }
