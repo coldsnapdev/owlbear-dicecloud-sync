@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T22:20:41.831Z",
+ "savedAt": "2026-12-21T22:21:44.705Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -959,6 +959,13 @@
    "turn": "Danzel",
    "kind": "hp",
    "text": "Rot Monstrosity 1: 78 → 64/136 (Typed \"-14\")"
+  },
+  {
+   "at": "2026-12-21T22:21:29.702Z",
+   "round": 10,
+   "turn": "Danzel",
+   "kind": "hp",
+   "text": "Jenok: 11 → 15/53 (Changed on their DiceCloud sheet)"
   }
  ]
 }
