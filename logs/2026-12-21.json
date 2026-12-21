@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T21:26:37.371Z",
+ "savedAt": "2026-12-21T21:26:53.317Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -155,6 +155,13 @@
    "turn": "Jenok",
    "kind": "turn",
    "text": "Jenok's turn"
+  },
+  {
+   "at": "2026-12-21T21:26:38.302Z",
+   "round": 6,
+   "turn": "Jenok",
+   "kind": "roll",
+   "text": "Rot Skulker 6 · Initiative: 8 d20 9 − 1"
   }
  ]
 }
