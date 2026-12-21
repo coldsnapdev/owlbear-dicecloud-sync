@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-21T22:26:16.298Z",
+ "savedAt": "2026-12-21T22:27:44.876Z",
  "tokens": {
   "8367561a-6dcc-4e83-a0ca-f90c3a66c604": [
    {
@@ -93,6 +93,12 @@
    {
     "key": "custom:vex",
     "label": "Vex"
+   }
+  ],
+  "19da09d9-c137-4ff7-89c7-8b7930a665b6": [
+   {
+    "key": "custom:blessed",
+    "label": "Blessed"
    }
   ]
  }
