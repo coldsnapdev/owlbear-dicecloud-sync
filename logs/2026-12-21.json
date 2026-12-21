@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T22:25:55.675Z",
+ "savedAt": "2026-12-21T22:26:38.026Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -994,6 +994,27 @@
    "turn": "Kal",
    "kind": "hp",
    "text": "Rot Monstrosity 1: 64 → 26/136 (Typed \"-38\")"
+  },
+  {
+   "at": "2026-12-21T22:26:01.657Z",
+   "round": 10,
+   "turn": "Kal",
+   "kind": "status",
+   "text": "Rot Monstrosity 1: + Vex"
+  },
+  {
+   "at": "2026-12-21T22:26:15.593Z",
+   "round": 10,
+   "turn": "Kal",
+   "kind": "status",
+   "text": "Kal: + Vex"
+  },
+  {
+   "at": "2026-12-21T22:26:23.016Z",
+   "round": 10,
+   "turn": "An",
+   "kind": "turn",
+   "text": "An's turn"
   }
  ]
 }
