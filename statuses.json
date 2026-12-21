@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-21T22:32:32.842Z",
+ "savedAt": "2026-12-21T22:33:05.387Z",
  "tokens": {
   "8367561a-6dcc-4e83-a0ca-f90c3a66c604": [
    {
@@ -91,6 +91,10 @@
    {
     "key": "custom:sap",
     "label": "Sap"
+   },
+   {
+    "key": "dead",
+    "label": "Dead"
    }
   ],
   "267fac38-3513-455a-8a59-84c8e286ad26": [
