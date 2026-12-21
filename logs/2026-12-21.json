@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T21:33:28.692Z",
+ "savedAt": "2026-12-21T21:34:04.087Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -288,6 +288,27 @@
    "turn": "Rot Skulker 9",
    "kind": "turn",
    "text": "Rot Skulker 9's turn"
+  },
+  {
+   "at": "2026-12-21T21:33:37.235Z",
+   "round": 7,
+   "turn": "Rot Skulker 9",
+   "kind": "roll",
+   "text": "Rot Skulker 9 · Lunge: 6 to hit d20 5 + 1misses Rot Skulker 3 AC 10, misses An AC 17"
+  },
+  {
+   "at": "2026-12-21T21:33:47.689Z",
+   "round": 7,
+   "turn": "Rot Monstrosity 1",
+   "kind": "turn",
+   "text": "Rot Monstrosity 1's turn"
+  },
+  {
+   "at": "2026-12-21T21:33:49.070Z",
+   "round": 7,
+   "turn": "Danzel",
+   "kind": "turn",
+   "text": "Danzel's turn"
   }
  ]
 }
