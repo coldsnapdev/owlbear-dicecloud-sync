@@ -1,4 +1,30 @@
 {
- "savedAt": "2026-12-15T09:41:50.776Z",
- "people": []
+ "savedAt": "2026-12-21T15:50:23.905Z",
+ "people": [
+  {
+   "id": "aldous-vey",
+   "name": "Aldous Vey",
+   "known": true
+  },
+  {
+   "id": "brannoc-moss",
+   "name": "Brannoc Moss",
+   "known": false
+  },
+  {
+   "id": "costin-marrow",
+   "name": "Costin Marrow",
+   "known": true
+  },
+  {
+   "id": "dagny-holt",
+   "name": "Dagny Holt",
+   "known": true
+  },
+  {
+   "id": "rue-ashdown",
+   "name": "Rue Ashdown",
+   "known": true
+  }
+ ]
 }
