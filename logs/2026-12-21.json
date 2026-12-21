@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T21:19:17.804Z",
+ "savedAt": "2026-12-21T21:19:36.050Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -50,6 +50,13 @@
    "turn": "Rot Skulker 3",
    "kind": "turn",
    "text": "Rot Skulker 3's turn"
+  },
+  {
+   "at": "2026-12-21T21:19:21.044Z",
+   "round": 5,
+   "turn": "Rot Skulker 3",
+   "kind": "roll",
+   "text": "Rot Skulker 3 · Lunge: 16 to hit d20 15 + 1hits Jenok AC 15"
   }
  ]
 }
