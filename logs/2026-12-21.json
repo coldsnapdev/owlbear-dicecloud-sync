@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T21:53:52.716Z",
+ "savedAt": "2026-12-21T21:54:30.134Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -575,6 +575,20 @@
    "turn": "Rot Skulker 10",
    "kind": "hp",
    "text": "Jenok: 30 → 7/53 (Changed on their DiceCloud sheet)"
+  },
+  {
+   "at": "2026-12-21T21:54:01.802Z",
+   "round": 8,
+   "turn": "Rot Skulker 10",
+   "kind": "hp",
+   "text": "Jenok: 7 → 29/53 (Changed on their DiceCloud sheet)"
+  },
+  {
+   "at": "2026-12-21T21:54:15.119Z",
+   "round": 8,
+   "turn": "Kal",
+   "kind": "turn",
+   "text": "Kal's turn"
   }
  ]
 }
