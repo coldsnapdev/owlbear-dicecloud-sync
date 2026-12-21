@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-21T22:27:52.674Z",
+ "savedAt": "2026-12-21T22:28:03.382Z",
  "tokens": {
   "8367561a-6dcc-4e83-a0ca-f90c3a66c604": [
    {
@@ -102,6 +102,12 @@
    }
   ],
   "80016fa7-dc65-44c7-99d3-bf3267732b8a": [
+   {
+    "key": "custom:blessed",
+    "label": "Blessed"
+   }
+  ],
+  "03a1c8df-1743-4efd-8dd5-4587684b2930": [
    {
     "key": "custom:blessed",
     "label": "Blessed"
