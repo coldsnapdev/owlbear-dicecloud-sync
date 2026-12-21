@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T21:48:01.815Z",
+ "savedAt": "2026-12-21T21:48:26.204Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -484,6 +484,20 @@
    "turn": "Rot Skulker 8",
    "kind": "turn",
    "text": "Rot Skulker 8's turn"
+  },
+  {
+   "at": "2026-12-21T21:48:07.032Z",
+   "round": 7,
+   "turn": "Rot Skulker 8",
+   "kind": "roll",
+   "text": "Rot Skulker 8 · Lunge: 15 to hit d20 14 + 1hits Jenok AC 15"
+  },
+  {
+   "at": "2026-12-21T21:48:11.202Z",
+   "round": 7,
+   "turn": "Rot Skulker 8",
+   "kind": "roll",
+   "text": "Rot Skulker 8 · Lunge: 6 necrotic 5 + 1"
   }
  ]
 }
