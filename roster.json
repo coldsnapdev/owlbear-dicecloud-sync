@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-21T22:08:03.816Z",
+ "savedAt": "2026-12-21T22:15:50.186Z",
  "combatants": [
   {
    "itemId": "80016fa7-dc65-44c7-99d3-bf3267732b8a",
@@ -18,12 +18,6 @@
    "name": "Rot Monstrosity 1",
    "initiative": 15,
    "ac": 14
-  },
-  {
-   "itemId": "0d5bcb27-b7f9-453d-a020-cbfb4f5b7338",
-   "name": "Rot Dreg 3",
-   "initiative": 15,
-   "ac": 8
   },
   {
    "itemId": "19da09d9-c137-4ff7-89c7-8b7930a665b6",
