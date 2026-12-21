@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T22:05:12.946Z",
+ "savedAt": "2026-12-21T22:06:21.134Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -785,6 +785,27 @@
    "turn": "Kal",
    "kind": "turn",
    "text": "Kal's turn"
+  },
+  {
+   "at": "2026-12-21T22:06:04.117Z",
+   "round": 9,
+   "turn": "Kal",
+   "kind": "hp",
+   "text": "Rot Skulker 11: 17 → 0/18 (Typed \"0\")"
+  },
+  {
+   "at": "2026-12-21T22:06:06.124Z",
+   "round": 9,
+   "turn": "Kal",
+   "kind": "fallen",
+   "text": "Rot Skulker 11: dead"
+  },
+  {
+   "at": "2026-12-21T22:06:06.124Z",
+   "round": 9,
+   "turn": "Kal",
+   "kind": "status",
+   "text": "Rot Skulker 11: + Dead"
   }
  ]
 }
