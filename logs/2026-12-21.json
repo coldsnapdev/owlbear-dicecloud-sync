@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T22:15:20.589Z",
+ "savedAt": "2026-12-21T22:16:19.100Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -862,6 +862,54 @@
    "turn": "Tenok",
    "kind": "hp",
    "text": "Tenok: 16 → 29/40 (Changed on their DiceCloud sheet)"
+  },
+  {
+   "at": "2026-12-21T22:15:21.423Z",
+   "round": 10,
+   "turn": "Tenok",
+   "kind": "hp",
+   "text": "Tenok: 29 → 40/40 (Changed on their DiceCloud sheet)"
+  },
+  {
+   "at": "2026-12-21T22:15:34.841Z",
+   "round": 10,
+   "turn": "Rot Skulker 9",
+   "kind": "turn",
+   "text": "Rot Skulker 9's turn"
+  },
+  {
+   "at": "2026-12-21T22:15:41.994Z",
+   "round": 10,
+   "turn": "Rot Dreg 3",
+   "kind": "turn",
+   "text": "Rot Dreg 3's turn"
+  },
+  {
+   "at": "2026-12-21T22:15:46.806Z",
+   "round": 10,
+   "kind": "turn",
+   "text": "Combat ended"
+  },
+  {
+   "at": "2026-12-21T22:15:57.758Z",
+   "round": 10,
+   "turn": "Tenok",
+   "kind": "turn",
+   "text": "Tenok's turn"
+  },
+  {
+   "at": "2026-12-21T22:16:03.207Z",
+   "round": 10,
+   "turn": "Rot Skulker 9",
+   "kind": "turn",
+   "text": "Rot Skulker 9's turn"
+  },
+  {
+   "at": "2026-12-21T22:16:04.089Z",
+   "round": 10,
+   "turn": "Rot Monstrosity 1",
+   "kind": "turn",
+   "text": "Rot Monstrosity 1's turn"
   }
  ]
 }
