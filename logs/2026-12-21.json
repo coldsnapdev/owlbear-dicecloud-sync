@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T21:21:22.211Z",
+ "savedAt": "2026-12-21T21:21:54.716Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -92,6 +92,13 @@
    "turn": "Rot Skulker 5",
    "kind": "roll",
    "text": "Dice · 1d4+1: 2 1 + 1"
+  },
+  {
+   "at": "2026-12-21T21:21:39.712Z",
+   "round": 6,
+   "turn": "Tenok",
+   "kind": "turn",
+   "text": "Round 6 · Tenok's turn"
   }
  ]
 }
