@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T21:56:19.590Z",
+ "savedAt": "2026-12-21T21:56:57.922Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -617,6 +617,20 @@
    "turn": "An",
    "kind": "turn",
    "text": "An's turn"
+  },
+  {
+   "at": "2026-12-21T21:56:35.220Z",
+   "round": 8,
+   "turn": "Rot Skulker 6",
+   "kind": "turn",
+   "text": "Rot Skulker 6's turn"
+  },
+  {
+   "at": "2026-12-21T21:56:42.912Z",
+   "round": 8,
+   "turn": "Jenok",
+   "kind": "turn",
+   "text": "Jenok's turn"
   }
  ]
 }
