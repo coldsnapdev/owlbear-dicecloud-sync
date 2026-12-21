@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T22:33:19.684Z",
+ "savedAt": "2026-12-21T22:34:20.646Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -1127,6 +1127,12 @@
    "turn": "Tenok",
    "kind": "status",
    "text": "Rot Monstrosity 1: + Dead"
+  },
+  {
+   "at": "2026-12-21T22:34:05.645Z",
+   "round": 11,
+   "kind": "turn",
+   "text": "Combat ended"
   }
  ]
 }
