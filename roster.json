@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-21T21:46:43.110Z",
+ "savedAt": "2026-12-21T21:55:43.201Z",
  "combatants": [
   {
    "itemId": "80016fa7-dc65-44c7-99d3-bf3267732b8a",
@@ -30,12 +30,6 @@
    "name": "Danzel",
    "initiative": 14,
    "ac": 17
-  },
-  {
-   "itemId": "f4eb7875-5e0a-449f-8f9b-8c13068c5255",
-   "name": "Rot Skulker 10",
-   "initiative": 10,
-   "ac": 10
   },
   {
    "itemId": "267fac38-3513-455a-8a59-84c8e286ad26",
