@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T22:18:21.608Z",
+ "savedAt": "2026-12-21T22:19:36.593Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -945,6 +945,13 @@
    "turn": "Danzel",
    "kind": "turn",
    "text": "Danzel's turn"
+  },
+  {
+   "at": "2026-12-21T22:19:21.584Z",
+   "round": 10,
+   "turn": "Danzel",
+   "kind": "hp",
+   "text": "Jenok: 0 → 11/49 (Changed on their DiceCloud sheet)"
   }
  ]
 }
