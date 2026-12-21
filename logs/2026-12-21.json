@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T21:18:20.458Z",
+ "savedAt": "2026-12-21T21:18:39.007Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -15,6 +15,13 @@
    "turn": "Jenok",
    "kind": "roll",
    "text": "Rot Skulker 2 · Constitution save: 21 d20 18 + 3"
+  },
+  {
+   "at": "2026-12-21T21:18:24.002Z",
+   "round": 5,
+   "turn": "Rot Skulker 2",
+   "kind": "turn",
+   "text": "Rot Skulker 2's turn"
   }
  ]
 }
