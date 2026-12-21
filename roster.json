@@ -1,4 +1,71 @@
 {
- "savedAt": "2026-12-21T15:28:21.827Z",
- "combatants": []
+ "savedAt": "2026-12-21T15:50:21.890Z",
+ "combatants": [
+  {
+   "itemId": "80016fa7-dc65-44c7-99d3-bf3267732b8a",
+   "name": "Tenok",
+   "initiative": 24,
+   "ac": 16
+  },
+  {
+   "itemId": "b28ca1c1-6920-4a6d-aa13-3818986444b6",
+   "name": "Rot Monstrosity 1",
+   "initiative": 15,
+   "ac": 14
+  },
+  {
+   "itemId": "19da09d9-c137-4ff7-89c7-8b7930a665b6",
+   "name": "Danzel",
+   "initiative": 14,
+   "ac": 17
+  },
+  {
+   "itemId": "b049f65a-5f93-41e2-a2dd-a8d576236f7d",
+   "name": "Rot Skulker 1",
+   "initiative": 14,
+   "ac": 10
+  },
+  {
+   "itemId": "267fac38-3513-455a-8a59-84c8e286ad26",
+   "name": "Kal",
+   "initiative": 9,
+   "ac": 16
+  },
+  {
+   "itemId": "f0da4bc6-2228-441c-9c08-98b452e754e8",
+   "name": "An",
+   "initiative": 8,
+   "ac": 17
+  },
+  {
+   "itemId": "03a1c8df-1743-4efd-8dd5-4587684b2930",
+   "name": "Jenok",
+   "initiative": 7,
+   "ac": 15
+  },
+  {
+   "itemId": "de55a2b0-1f47-4744-8211-69519e3e3208",
+   "name": "Rot Dreg",
+   "initiative": 3,
+   "ac": 8
+  },
+  {
+   "itemId": "e163f3aa-0517-48fa-9ec2-c86b62d6837d",
+   "name": "Rot Skulker 3",
+   "initiative": 0,
+   "ac": 10
+  },
+  {
+   "itemId": "9e46adb0-620c-4aa7-b769-e9b53bec6149",
+   "name": "Rot Skulker 5",
+   "initiative": 0,
+   "ac": 10
+  },
+  {
+   "itemId": "b3fe671e-a5dd-4f3b-8859-94069f7609e2",
+   "name": "Rot Skulker 2",
+   "initiative": 0,
+   "ac": 10
+  }
+ ]
 }
