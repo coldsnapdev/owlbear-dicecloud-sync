@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "savedAt": "2026-12-21T21:43:49.152Z",
+ "savedAt": "2026-12-21T21:45:39.047Z",
  "entries": [
   {
    "at": "2026-12-21T21:17:00.288Z",
@@ -407,6 +407,48 @@
    "turn": "Jenok",
    "kind": "roll",
    "text": "Rot Skulker 6 · Lunge: 11 to hit d20 10 + 1misses Jenok AC 15"
+  },
+  {
+   "at": "2026-12-21T21:44:37.905Z",
+   "round": 7,
+   "turn": "Rot Skulker 7",
+   "kind": "turn",
+   "text": "Rot Skulker 7's turn"
+  },
+  {
+   "at": "2026-12-21T21:44:47.497Z",
+   "round": 7,
+   "turn": "Rot Skulker 7",
+   "kind": "roll",
+   "text": "Rot Skulker 7 · Lunge: 2 to hit d20 1 + 1 Natural 1"
+  },
+  {
+   "at": "2026-12-21T21:44:58.126Z",
+   "round": 7,
+   "turn": "Rot Skulker 11",
+   "kind": "turn",
+   "text": "Rot Skulker 11's turn"
+  },
+  {
+   "at": "2026-12-21T21:45:06.937Z",
+   "round": 7,
+   "turn": "Rot Skulker 4",
+   "kind": "turn",
+   "text": "Rot Skulker 4's turn"
+  },
+  {
+   "at": "2026-12-21T21:45:16.919Z",
+   "round": 7,
+   "turn": "Rot Skulker 4",
+   "kind": "roll",
+   "text": "Rot Skulker 4 · Lunge: 15 to hit d20 14 + 1"
+  },
+  {
+   "at": "2026-12-21T21:45:24.044Z",
+   "round": 7,
+   "turn": "Rot Skulker 4",
+   "kind": "roll",
+   "text": "Rot Skulker 4 · Lunge: 5 necrotic 4 + 1"
   }
  ]
 }
