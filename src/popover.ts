@@ -75,6 +75,11 @@ app.innerHTML = `
       <label class="hint"><input id="veil-on" type="checkbox" checked /> New scenes open on black for players</label>
     </div>
     <div class="set">
+      <h3>Room data</h3>
+      <div class="status" id="room-bytes"></div>
+      <div class="hint" id="room-keys"></div>
+    </div>
+    <div class="set">
       <h3>DiceCloud login</h3>
       <input id="username" type="text" placeholder="Username or email" autocomplete="off" />
       <input id="password" type="password" placeholder="Password" autocomplete="off" />
@@ -145,7 +150,20 @@ async function loadSceneBits() {
   (document.getElementById("card-time") as HTMLInputElement).value = c?.time ?? "";
   (document.getElementById("card-date") as HTMLInputElement).checked = c ? !!c.date : true;
 }
+// --- Room data: Owlbear allows 16 KB shared across every extension in the room -----------------
+async function showRoomBytes() {
+  const meta = await OBR.room.getMetadata();
+  const size = (v: unknown) => new Blob([JSON.stringify(v)]).size;
+  const total = size(meta);
+  const st = document.getElementById("room-bytes")!;
+  st.textContent = `${(total / 1024).toFixed(1)} of 16 KB`;
+  st.className = `status ${total > 14 * 1024 ? "error" : "ok"}`;
+  const rows = Object.entries(meta).map(([k, v]) => [k, size(v) + k.length + 4] as const).sort((a, b) => b[1] - a[1]).slice(0, 8);
+  document.getElementById("room-keys")!.innerHTML = rows.map(([k, n]) => `${k.replace(/</g, "&lt;")}: ${(n / 1024).toFixed(1)} KB`).join("<br>");
+}
 OBR.onReady(() => {
+  void showRoomBytes();
+  OBR.room.onMetadataChange(() => void showRoomBytes());
   void loadSceneBits();
   void showVeil();
   OBR.scene.onReadyChange(() => {
