@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-23T08:55:05.144Z",
+ "savedAt": "2026-12-23T09:24:58.582Z",
  "characters": [
   {
    "name": "An Kanglan",
@@ -734,6 +734,16 @@
      "quantity": 1,
      "value": 5,
      "weight": 2
+    },
+    {
+     "name": "Isolde's Immovable Rod",
+     "quantity": 1,
+     "attuned": true
+    },
+    {
+     "name": "Isolde's Shifting Pigments",
+     "quantity": 1,
+     "requiresAttunement": true
     },
     {
      "name": "Javelin",
