@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-23",
+ "savedAt": "2026-12-23T09:59:36.664Z",
+ "entries": [
+  {
+   "at": "2026-12-23T09:59:21.650Z",
+   "round": 0,
+   "kind": "fallen",
+   "text": "Baby Bear: dead"
+  },
+  {
+   "at": "2026-12-23T09:59:21.651Z",
+   "round": 0,
+   "kind": "status",
+   "text": "Baby Bear: + Dead"
+  }
+ ]
+}
