@@ -16,6 +16,7 @@ import { diceCloudLogin, fetchCreatureStats, fetchCompanionStats, fetchHealthBar
 import { damageAttribute } from "./dicecloudWrite";
 import { writeForgeStats, getCombatRoster, readForgeStats } from "./forge";
 import { getMappings, getStoredCredentials, reconcileMappings, type Mapping } from "./config";
+import { saveInventories } from "./inventory";
 import { getGitHubToken, rosterFingerprint, saveRoster, toRosterEntries, pollStatuses, pollCommands, type StatusFile, type PanelCommand } from "./mailbox";
 import { buildLabel, buildShape, type Item } from "@owlbear-rodeo/sdk";
 import { statusDef, tokenText, CUSTOM_COLOUR } from "./statuses";
@@ -729,6 +730,15 @@ OBR.onReady(async () => {
   startCardHost().catch((err) => log("Title cards failed to start:", err));
   startVeilHost().catch((err) => log("The black screen failed to start:", err));
   startClockHost().catch((err) => log("The on-screen clock failed to start:", err));
+  // the party's inventories, for prep: shortly after opening, then every half hour
+  const snapshot = async () => {
+    const dc = await ensureSession();
+    if (!dc) return;
+    const n = await saveInventories(dc.token).catch((err) => (log("Inventory snapshot failed:", err), 0));
+    if (n) log(`Inventory snapshot saved for ${n} characters.`);
+  };
+  setTimeout(() => void snapshot(), 20_000);
+  setInterval(() => void snapshot(), 30 * 60_000);
 
   if (await OBR.scene.isReady()) {
     startPolling();

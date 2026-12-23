@@ -121,6 +121,49 @@ function readMultipliers(variables: any): Record<string, number> {
   return out;
 }
 
+export interface InventoryItem {
+  name: string;
+  quantity: number;
+  value?: number;
+  weight?: number;
+  equipped?: boolean;
+  attuned?: boolean;
+  requiresAttunement?: boolean;
+  container?: string;
+}
+/** A character's inventory: every item on the sheet, with the container it sits in. */
+export async function fetchInventory(creatureId: string, token: string): Promise<{ name: string; items: InventoryItem[] }> {
+  const { creature, props } = await fetchCreatureSheet(creatureId, token);
+  const live = props.filter((p) => p && !p.removed);
+  const containers = new Map<string, string>(live.filter((p) => p.type === "container").map((p) => [p._id, p.name ?? "Container"]));
+  const items = live
+    .filter((p) => p.type === "item")
+    .map((p): InventoryItem => {
+      // DiceCloud has stored the tree two ways over the years: parent/ancestors refs, or parentId
+      // plus nested-set left/right numbers. Try both.
+      const anc: any[] = Array.isArray(p.ancestors) ? p.ancestors : [];
+      let inside: string | undefined = [p.parentId, p.parent?.id, ...anc.slice().reverse().map((a: any) => a?.id)].find((id: string | undefined) => !!id && containers.has(id));
+      if (!inside && typeof p.left === "number") {
+        const holder = live
+          .filter((c) => c.type === "container" && typeof c.left === "number" && c.left < p.left && c.right > p.right)
+          .sort((x, y) => y.left - x.left)[0];
+        inside = holder?._id;
+      }
+      return {
+        name: p.name ?? "(unnamed)",
+        quantity: typeof p.quantity === "number" ? p.quantity : 1,
+        ...(typeof p.value === "number" ? { value: p.value } : {}),
+        ...(typeof p.weight === "number" ? { weight: p.weight } : {}),
+        ...(p.equipped ? { equipped: true } : {}),
+        ...(p.attuned ? { attuned: true } : {}),
+        ...(p.requiresAttunement ? { requiresAttunement: true } : {}),
+        ...(inside ? { container: containers.get(inside) } : {}),
+      };
+    })
+    .sort((a, b) => (a.container ?? "").localeCompare(b.container ?? "") || a.name.localeCompare(b.name));
+  return { name: creature?.name ?? creatureId, items };
+}
+
 /** The sheet's main HP and temp HP bars, as full property documents (needed to damage them). */
 export async function fetchHealthBars(creatureId: string, token: string, companion = false): Promise<{ hp?: any; temp?: any }> {
   const { props } = await fetchCreatureSheet(creatureId, token);
