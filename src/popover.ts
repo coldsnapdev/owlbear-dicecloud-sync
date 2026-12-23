@@ -17,6 +17,7 @@ import {
 import { isForgeUnit, readForgeStats } from "./forge";
 import { getGitHubToken, getMailboxStatus, setGitHubToken } from "./mailbox";
 import { addPartyToScene, getParty, removeFromParty, roomBytes, saveParty } from "./party";
+import { saveInventories, inventoryReport } from "./inventory";
 import {
   getCharacterLinks,
   getMappings,
@@ -73,6 +74,10 @@ app.innerHTML = `
     <div class="set">
       <h3>Scenes</h3>
       <label class="hint"><input id="veil-on" type="checkbox" checked /> New scenes open on black for players</label>
+    </div>
+    <div class="set">
+      <h3>Party inventories</h3>
+      <div class="row"><button id="inv-save" type="button">Save snapshot</button><span id="inv-status" class="status"></span></div>
     </div>
     <div class="set">
       <h3>Room data</h3>
@@ -150,6 +155,27 @@ async function loadSceneBits() {
   (document.getElementById("card-time") as HTMLInputElement).value = c?.time ?? "";
   (document.getElementById("card-date") as HTMLInputElement).checked = c ? !!c.date : true;
 }
+// --- Party inventories: a snapshot to GitHub for prep -----------------------------------------
+document.getElementById("inv-save")!.addEventListener("click", async () => {
+  const btn = document.getElementById("inv-save") as HTMLButtonElement;
+  const st = document.getElementById("inv-status")!;
+  btn.disabled = true;
+  st.textContent = "Saving…";
+  st.className = "status";
+  try {
+    const creds = getStoredCredentials();
+    if (!creds) throw new Error("no DiceCloud login saved");
+    const session = await diceCloudLogin(creds.usernameOrEmail, creds.password);
+    const n = await saveInventories(session.token);
+    st.textContent = n ? `Saved: ${n} characters` : inventoryReport();
+    st.className = `status ${n ? "ok" : "error"}`;
+  } catch (e) {
+    st.textContent = "Couldn't save: " + String((e as Error)?.message ?? e);
+    st.className = "status error";
+  } finally {
+    btn.disabled = false;
+  }
+});
 // --- Room data: Owlbear allows 16 KB shared across every extension in the room -----------------
 async function showRoomBytes() {
   const meta = await OBR.room.getMetadata();
