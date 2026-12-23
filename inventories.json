@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-23T09:24:58.582Z",
+ "savedAt": "2026-12-23T10:24:58.842Z",
  "characters": [
   {
    "name": "An Kanglan",
@@ -841,7 +841,7 @@
     },
     {
      "name": "Gold piece",
-     "quantity": 94,
+     "quantity": 129,
      "value": 1,
      "weight": 0.02,
      "container": "Coins"
