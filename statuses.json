@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-21T23:02:20.165Z",
+ "savedAt": "2026-12-23T09:59:22.353Z",
  "tokens": {
   "8367561a-6dcc-4e83-a0ca-f90c3a66c604": [
    {
@@ -122,6 +122,12 @@
    }
   ],
   "16c45a1f-71a2-4dac-94d9-a142a0e5bf7b": [
+   {
+    "key": "dead",
+    "label": "Dead"
+   }
+  ],
+  "b60883d9-805d-40f8-95fa-06c8a399ed8c": [
    {
     "key": "dead",
     "label": "Dead"
