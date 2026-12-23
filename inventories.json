@@ -1,0 +1,1032 @@
+{
+ "savedAt": "2026-12-23T08:55:05.144Z",
+ "characters": [
+  {
+   "name": "An Kanglan",
+   "token": "An Kanglan (Glasses)",
+   "items": [
+    {
+     "name": "1 family photo",
+     "quantity": 1
+    },
+    {
+     "name": "1 Lucky Charm (dried starfish)",
+     "quantity": 1
+    },
+    {
+     "name": "Backpack",
+     "quantity": 1,
+     "value": 2,
+     "weight": 5
+    },
+    {
+     "name": "Bedroll",
+     "quantity": 1,
+     "value": 1,
+     "weight": 7
+    },
+    {
+     "name": "Boots of False Tracks",
+     "quantity": 1,
+     "equipped": true
+    },
+    {
+     "name": "Dagger",
+     "quantity": 3,
+     "value": 2,
+     "weight": 1,
+     "equipped": true
+    },
+    {
+     "name": "Flute",
+     "quantity": 1,
+     "value": 2,
+     "weight": 1
+    },
+    {
+     "name": "Oil",
+     "quantity": 2,
+     "value": 0.1,
+     "weight": 1
+    },
+    {
+     "name": "Quarterstaff",
+     "quantity": 1,
+     "value": 0.2,
+     "weight": 4,
+     "equipped": true
+    },
+    {
+     "name": "Rations",
+     "quantity": 10,
+     "value": 0.5,
+     "weight": 2
+    },
+    {
+     "name": "Rope",
+     "quantity": 1,
+     "value": 1,
+     "weight": 5
+    },
+    {
+     "name": "Rope",
+     "quantity": 1,
+     "value": 1,
+     "weight": 5
+    },
+    {
+     "name": "Rot Infestation",
+     "quantity": 1,
+     "equipped": true
+    },
+    {
+     "name": "Silver locket",
+     "quantity": 1
+    },
+    {
+     "name": "The Kindling Ring",
+     "quantity": 1,
+     "equipped": true,
+     "attuned": true,
+     "requiresAttunement": true
+    },
+    {
+     "name": "Tinderbox",
+     "quantity": 1,
+     "value": 0.5,
+     "weight": 1
+    },
+    {
+     "name": "Torch",
+     "quantity": 10,
+     "value": 0.01,
+     "weight": 1
+    },
+    {
+     "name": "Traveler's Clothes",
+     "quantity": 1,
+     "value": 2,
+     "weight": 4
+    },
+    {
+     "name": "Waterskin",
+     "quantity": 1,
+     "value": 0.2,
+     "weight": 5
+    },
+    {
+     "name": "Copper piece",
+     "quantity": 17,
+     "value": 0.01,
+     "weight": 0.02,
+     "container": "Coins"
+    },
+    {
+     "name": "Gold piece",
+     "quantity": 185,
+     "value": 1,
+     "weight": 0.02,
+     "container": "Coins"
+    },
+    {
+     "name": "Gold piece",
+     "quantity": 112,
+     "value": 1,
+     "container": "Coins"
+    },
+    {
+     "name": "Platinum piece",
+     "quantity": 0,
+     "value": 10,
+     "weight": 0.02,
+     "container": "Coins"
+    },
+    {
+     "name": "Silver piece",
+     "quantity": 19,
+     "value": 0.1,
+     "weight": 0.02,
+     "container": "Coins"
+    },
+    {
+     "name": "1 Use of a Healer's Kit",
+     "quantity": 10,
+     "value": 0.5,
+     "weight": 3,
+     "container": "Useful Items"
+    },
+    {
+     "name": "1 Use of a Healer's Kit",
+     "quantity": 10,
+     "value": 0.5,
+     "weight": 3,
+     "container": "Useful Items"
+    },
+    {
+     "name": "Herbalism Kit",
+     "quantity": 1,
+     "value": 5,
+     "weight": 3,
+     "container": "Useful Items"
+    },
+    {
+     "name": "Medicinal Herbs",
+     "quantity": 1,
+     "value": 80,
+     "container": "Useful Items"
+    },
+    {
+     "name": "Navigator's Tools",
+     "quantity": 1,
+     "value": 25,
+     "weight": 2,
+     "container": "Useful Items"
+    }
+   ]
+  },
+  {
+   "name": "Danzel Sable",
+   "token": "Danzel",
+   "items": [
+    {
+     "name": "+1 Dagger",
+     "quantity": 1,
+     "weight": 1,
+     "equipped": true
+    },
+    {
+     "name": "Backpack",
+     "quantity": 1,
+     "value": 2,
+     "weight": 5,
+     "equipped": true
+    },
+    {
+     "name": "Chest",
+     "quantity": 1,
+     "value": 5,
+     "weight": 25,
+     "equipped": true
+    },
+    {
+     "name": "Costume [Magistrate]",
+     "quantity": 1,
+     "value": 5,
+     "weight": 4,
+     "equipped": true
+    },
+    {
+     "name": "Flute",
+     "quantity": 1,
+     "value": 2,
+     "weight": 1,
+     "equipped": true
+    },
+    {
+     "name": "Mirelda's Coin",
+     "quantity": 1,
+     "weight": 0,
+     "equipped": true
+    },
+    {
+     "name": "The Officiant's Stole",
+     "quantity": 1,
+     "equipped": true,
+     "attuned": true,
+     "requiresAttunement": true
+    },
+    {
+     "name": "Bedroll",
+     "quantity": 1,
+     "value": 1,
+     "weight": 7,
+     "container": "Backpack"
+    },
+    {
+     "name": "Dagger",
+     "quantity": 2,
+     "value": 2,
+     "weight": 1,
+     "container": "Backpack"
+    },
+    {
+     "name": "Enlargement Leaf",
+     "quantity": 12,
+     "container": "Backpack"
+    },
+    {
+     "name": "Perfume",
+     "quantity": 1,
+     "value": 5,
+     "weight": 0,
+     "container": "Backpack"
+    },
+    {
+     "name": "Rations",
+     "quantity": 9,
+     "value": 0.5,
+     "weight": 2,
+     "container": "Backpack"
+    },
+    {
+     "name": "Thieves' Tools",
+     "quantity": 1,
+     "value": 25,
+     "weight": 1,
+     "container": "Backpack"
+    },
+    {
+     "name": "Tinderbox",
+     "quantity": 1,
+     "value": 0.5,
+     "weight": 1,
+     "container": "Backpack"
+    },
+    {
+     "name": "Waterskin",
+     "quantity": 1,
+     "value": 0.2,
+     "weight": 5,
+     "container": "Backpack"
+    },
+    {
+     "name": "Bullseye Lantern",
+     "quantity": 1,
+     "value": 10,
+     "weight": 2,
+     "container": "Chest"
+    },
+    {
+     "name": "Costume [Exotic Dancer]",
+     "quantity": 1,
+     "value": 5,
+     "weight": 4,
+     "container": "Chest"
+    },
+    {
+     "name": "Costume [Merchant]",
+     "quantity": 1,
+     "value": 5,
+     "weight": 4,
+     "container": "Chest"
+    },
+    {
+     "name": "Disguise Kit",
+     "quantity": 1,
+     "value": 25,
+     "weight": 3,
+     "container": "Chest"
+    },
+    {
+     "name": "Fine Clothes",
+     "quantity": 1,
+     "value": 15,
+     "weight": 6,
+     "container": "Chest"
+    },
+    {
+     "name": "Forgery Kit",
+     "quantity": 1,
+     "value": 15,
+     "weight": 5,
+     "container": "Chest"
+    },
+    {
+     "name": "Oil",
+     "quantity": 8,
+     "value": 0.1,
+     "weight": 1,
+     "container": "Chest"
+    },
+    {
+     "name": "Copper piece",
+     "quantity": 8,
+     "value": 0.01,
+     "weight": 0.02,
+     "container": "Coins"
+    },
+    {
+     "name": "Gold piece",
+     "quantity": 38,
+     "value": 1,
+     "weight": 0.02,
+     "container": "Coins"
+    },
+    {
+     "name": "Platinum piece",
+     "quantity": 0,
+     "value": 10,
+     "weight": 0.02,
+     "container": "Coins"
+    },
+    {
+     "name": "Silver piece",
+     "quantity": 1,
+     "value": 0.1,
+     "weight": 0.02,
+     "container": "Coins"
+    }
+   ]
+  },
+  {
+   "name": "Jenok Neoheim",
+   "token": "Jenok",
+   "items": [
+    {
+     "name": "1 Use of a Healer's Kit",
+     "quantity": 10,
+     "value": 0.5,
+     "weight": 3
+    },
+    {
+     "name": "Backpack",
+     "quantity": 1,
+     "value": 2,
+     "weight": 5
+    },
+    {
+     "name": "Bedroll",
+     "quantity": 1,
+     "value": 1,
+     "weight": 7
+    },
+    {
+     "name": "Carpenter's Tools",
+     "quantity": 1,
+     "value": 8,
+     "weight": 6
+    },
+    {
+     "name": "Gem",
+     "quantity": 3,
+     "value": 10
+    },
+    {
+     "name": "Gold piece",
+     "quantity": 30,
+     "value": 1
+    },
+    {
+     "name": "Greataxe",
+     "quantity": 1,
+     "value": 30,
+     "weight": 7,
+     "equipped": true
+    },
+    {
+     "name": "Handaxe",
+     "quantity": 4,
+     "value": 5,
+     "weight": 2,
+     "equipped": true
+    },
+    {
+     "name": "Iron Pot",
+     "quantity": 1,
+     "value": 2,
+     "weight": 10
+    },
+    {
+     "name": "Oil",
+     "quantity": 2,
+     "value": 0.1,
+     "weight": 1
+    },
+    {
+     "name": "Rations",
+     "quantity": 10,
+     "value": 0.5,
+     "weight": 2
+    },
+    {
+     "name": "Rope",
+     "quantity": 1,
+     "value": 1,
+     "weight": 5
+    },
+    {
+     "name": "Rot Infestation",
+     "quantity": 1,
+     "equipped": true
+    },
+    {
+     "name": "Shovel",
+     "quantity": 1,
+     "value": 2,
+     "weight": 5
+    },
+    {
+     "name": "Sickle",
+     "quantity": 1,
+     "value": 1,
+     "weight": 2
+    },
+    {
+     "name": "Spark-stone Pendant",
+     "quantity": 1,
+     "equipped": true,
+     "attuned": true,
+     "requiresAttunement": true
+    },
+    {
+     "name": "Tinderbox",
+     "quantity": 1,
+     "value": 0.5,
+     "weight": 1
+    },
+    {
+     "name": "Torch",
+     "quantity": 10,
+     "value": 0.01,
+     "weight": 1
+    },
+    {
+     "name": "Waterskin",
+     "quantity": 1,
+     "value": 0.2,
+     "weight": 5
+    },
+    {
+     "name": "Copper piece",
+     "quantity": 0,
+     "value": 0.01,
+     "weight": 0.02,
+     "container": "Coins"
+    },
+    {
+     "name": "Gold piece",
+     "quantity": 160,
+     "value": 1,
+     "weight": 0.02,
+     "container": "Coins"
+    },
+    {
+     "name": "Platinum piece",
+     "quantity": 0,
+     "value": 10,
+     "weight": 0.02,
+     "container": "Coins"
+    },
+    {
+     "name": "Silver piece",
+     "quantity": 13,
+     "value": 0.1,
+     "weight": 0.02,
+     "container": "Coins"
+    }
+   ]
+  },
+  {
+   "name": "Kallum Eaves",
+   "token": "Kal",
+   "items": [
+    {
+     "name": "Backpack",
+     "quantity": 1,
+     "value": 2,
+     "weight": 5
+    },
+    {
+     "name": "Ball Bearings",
+     "quantity": 1,
+     "value": 1,
+     "weight": 2
+    },
+    {
+     "name": "Bell",
+     "quantity": 1,
+     "value": 1
+    },
+    {
+     "name": "Candle",
+     "quantity": 10,
+     "value": 0.01
+    },
+    {
+     "name": "Crowbar",
+     "quantity": 1,
+     "value": 2,
+     "weight": 5
+    },
+    {
+     "name": "Dagger",
+     "quantity": 2,
+     "value": 2,
+     "weight": 1,
+     "equipped": true
+    },
+    {
+     "name": "Hooded Lantern",
+     "quantity": 1,
+     "value": 5,
+     "weight": 2
+    },
+    {
+     "name": "Leather Armor",
+     "quantity": 1,
+     "value": 10,
+     "weight": 10,
+     "equipped": true
+    },
+    {
+     "name": "Oil",
+     "quantity": 7,
+     "value": 0.1,
+     "weight": 1
+    },
+    {
+     "name": "Playing Cards",
+     "quantity": 1,
+     "value": 0.5,
+     "weight": 0
+    },
+    {
+     "name": "Quiver",
+     "quantity": 1,
+     "value": 1,
+     "weight": 1,
+     "equipped": true
+    },
+    {
+     "name": "Rations",
+     "quantity": 5,
+     "value": 0.5,
+     "weight": 2
+    },
+    {
+     "name": "Rope",
+     "quantity": 1,
+     "value": 1,
+     "weight": 5
+    },
+    {
+     "name": "Shortbow",
+     "quantity": 1,
+     "value": 25,
+     "weight": 2,
+     "equipped": true
+    },
+    {
+     "name": "Shortsword",
+     "quantity": 1,
+     "value": 10,
+     "weight": 2
+    },
+    {
+     "name": "Thieves' Tools",
+     "quantity": 1,
+     "value": 25,
+     "weight": 1
+    },
+    {
+     "name": "Tinderbox",
+     "quantity": 1,
+     "value": 0.5,
+     "weight": 1
+    },
+    {
+     "name": "Waterskin",
+     "quantity": 1,
+     "value": 0.2,
+     "weight": 5
+    },
+    {
+     "name": "Copper piece",
+     "quantity": 0,
+     "value": 0.01,
+     "weight": 0.02,
+     "container": "Coins"
+    },
+    {
+     "name": "Gold piece",
+     "quantity": 64,
+     "value": 1,
+     "container": "Coins"
+    },
+    {
+     "name": "Platinum piece",
+     "quantity": 0,
+     "value": 10,
+     "weight": 0.02,
+     "container": "Coins"
+    },
+    {
+     "name": "Silver piece",
+     "quantity": 0,
+     "value": 0.1,
+     "weight": 0.02,
+     "container": "Coins"
+    },
+    {
+     "name": "Arrow",
+     "quantity": 16,
+     "value": 0.05,
+     "weight": 0.05,
+     "container": "Quiver"
+    }
+   ]
+  },
+  {
+   "name": "Tenok Neoheim",
+   "token": "Tenok",
+   "items": [
+    {
+     "name": "Backpack",
+     "quantity": 1,
+     "value": 2,
+     "weight": 5
+    },
+    {
+     "name": "Bolt",
+     "quantity": 23,
+     "value": 0.05,
+     "weight": 0.075
+    },
+    {
+     "name": "Caltrops",
+     "quantity": 1,
+     "value": 1,
+     "weight": 2
+    },
+    {
+     "name": "Chain Shirt",
+     "quantity": 1,
+     "value": 50,
+     "weight": 20,
+     "equipped": true
+    },
+    {
+     "name": "Crowbar",
+     "quantity": 1,
+     "value": 2,
+     "weight": 5
+    },
+    {
+     "name": "Dragonchess Set",
+     "quantity": 1,
+     "value": 1,
+     "weight": 0.5
+    },
+    {
+     "name": "Flail",
+     "quantity": 1,
+     "value": 10,
+     "weight": 2
+    },
+    {
+     "name": "Gemstone",
+     "quantity": 1,
+     "value": 10
+    },
+    {
+     "name": "Gold piece",
+     "quantity": 0,
+     "value": 1
+    },
+    {
+     "name": "Greatsword",
+     "quantity": 1,
+     "value": 50,
+     "weight": 6
+    },
+    {
+     "name": "Hooded Lantern",
+     "quantity": 1,
+     "value": 5,
+     "weight": 2
+    },
+    {
+     "name": "Javelin",
+     "quantity": 8,
+     "value": 0.5,
+     "weight": 2
+    },
+    {
+     "name": "Light Crossbow",
+     "quantity": 1,
+     "value": 25,
+     "weight": 5,
+     "equipped": true
+    },
+    {
+     "name": "Manacles",
+     "quantity": 1,
+     "value": 2,
+     "weight": 6
+    },
+    {
+     "name": "Oil",
+     "quantity": 2,
+     "value": 0.1,
+     "weight": 1
+    },
+    {
+     "name": "Quiver",
+     "quantity": 1,
+     "value": 1,
+     "weight": 1
+    },
+    {
+     "name": "Rations",
+     "quantity": 10,
+     "value": 0.5,
+     "weight": 2
+    },
+    {
+     "name": "Rope",
+     "quantity": 1,
+     "value": 1,
+     "weight": 5
+    },
+    {
+     "name": "Rot Infestation",
+     "quantity": 1,
+     "equipped": true
+    },
+    {
+     "name": "Spear",
+     "quantity": 1,
+     "value": 1,
+     "weight": 3,
+     "equipped": true
+    },
+    {
+     "name": "The Quietus Box",
+     "quantity": 1,
+     "equipped": true,
+     "attuned": true,
+     "requiresAttunement": true
+    },
+    {
+     "name": "Tinderbox",
+     "quantity": 1,
+     "value": 0.5,
+     "weight": 1
+    },
+    {
+     "name": "Torch",
+     "quantity": 10,
+     "value": 0.01,
+     "weight": 1
+    },
+    {
+     "name": "Traveler's Clothes",
+     "quantity": 1,
+     "value": 2,
+     "weight": 4,
+     "equipped": true
+    },
+    {
+     "name": "Waterskin",
+     "quantity": 1,
+     "value": 0.2,
+     "weight": 5
+    },
+    {
+     "name": "Copper piece",
+     "quantity": 7,
+     "value": 0.01,
+     "weight": 0.02,
+     "container": "Coins"
+    },
+    {
+     "name": "Gold piece",
+     "quantity": 94,
+     "value": 1,
+     "weight": 0.02,
+     "container": "Coins"
+    },
+    {
+     "name": "Platinum piece",
+     "quantity": 0,
+     "value": 10,
+     "weight": 0.02,
+     "container": "Coins"
+    },
+    {
+     "name": "Silver piece",
+     "quantity": 7,
+     "value": 0.1,
+     "weight": 0.02,
+     "container": "Coins"
+    }
+   ]
+  },
+  {
+   "name": "Wren Halloway",
+   "token": "Wren",
+   "items": [
+    {
+     "name": "Alchemist's Supplies",
+     "quantity": 1,
+     "value": 50,
+     "weight": 8
+    },
+    {
+     "name": "Backpack",
+     "quantity": 1,
+     "value": 2,
+     "weight": 5
+    },
+    {
+     "name": "Book",
+     "quantity": 1,
+     "value": 25,
+     "weight": 5
+    },
+    {
+     "name": "Dagger",
+     "quantity": 2,
+     "value": 2,
+     "weight": 1,
+     "equipped": true
+    },
+    {
+     "name": "Dice Set",
+     "quantity": 1,
+     "value": 0.01,
+     "weight": 0
+    },
+    {
+     "name": "Ink",
+     "quantity": 1,
+     "value": 10
+    },
+    {
+     "name": "Ink Pen",
+     "quantity": 1,
+     "value": 0.02
+    },
+    {
+     "name": "Lamp",
+     "quantity": 1,
+     "value": 0.5,
+     "weight": 1
+    },
+    {
+     "name": "Lyre",
+     "quantity": 1,
+     "value": 30,
+     "weight": 2
+    },
+    {
+     "name": "Oil",
+     "quantity": 10,
+     "value": 0.1,
+     "weight": 1
+    },
+    {
+     "name": "Parchment",
+     "quantity": 13,
+     "value": 0.1
+    },
+    {
+     "name": "Robe",
+     "quantity": 1,
+     "value": 1,
+     "weight": 4,
+     "equipped": true
+    },
+    {
+     "name": "Robe",
+     "quantity": 1,
+     "value": 1,
+     "weight": 4
+    },
+    {
+     "name": "Rot Infestation",
+     "quantity": 1,
+     "equipped": true
+    },
+    {
+     "name": "Slightly Used Scarp Parchment",
+     "quantity": 5
+    },
+    {
+     "name": "Spellbook",
+     "quantity": 1,
+     "value": 25,
+     "weight": 3
+    },
+    {
+     "name": "Staff",
+     "quantity": 1,
+     "value": 5,
+     "weight": 4,
+     "equipped": true
+    },
+    {
+     "name": "The Quietus Box",
+     "quantity": 1,
+     "equipped": true,
+     "attuned": true,
+     "requiresAttunement": true
+    },
+    {
+     "name": "Copper piece",
+     "quantity": 90,
+     "value": 0.01,
+     "weight": 0.02,
+     "container": "Coins"
+    },
+    {
+     "name": "Gold piece",
+     "quantity": 283,
+     "value": 1,
+     "container": "Coins"
+    },
+    {
+     "name": "Platinum piece",
+     "quantity": 0,
+     "value": 10,
+     "weight": 0.02,
+     "container": "Coins"
+    },
+    {
+     "name": "Silver piece",
+     "quantity": 35,
+     "value": 0.1,
+     "weight": 0.02,
+     "container": "Coins"
+    },
+    {
+     "name": "Aeronite Ring",
+     "quantity": 1,
+     "container": "Items"
+    },
+    {
+     "name": "Blue Gem",
+     "quantity": 1,
+     "container": "Items"
+    },
+    {
+     "name": "Box Artifact",
+     "quantity": 1,
+     "container": "Items"
+    },
+    {
+     "name": "Oil of Slipperiness",
+     "quantity": 1,
+     "container": "Potions"
+    },
+    {
+     "name": "Perfume of Bewitching",
+     "quantity": 1,
+     "container": "Potions"
+    },
+    {
+     "name": "Potion of Healing",
+     "quantity": 2,
+     "value": 50,
+     "weight": 0.5,
+     "container": "Potions"
+    },
+    {
+     "name": "Spell Scroll: Identify",
+     "quantity": 1,
+     "container": "Spell Scrolls"
+    }
+   ]
+  }
+ ]
+}
