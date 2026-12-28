@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-28T12:33:29.353Z",
+ "savedAt": "2026-12-28T13:03:10.363Z",
  "characters": [
   {
    "name": "An Kanglan",
@@ -47,6 +47,18 @@
      "name": "Gems (35 gp)",
      "quantity": 1,
      "value": 35
+    },
+    {
+     "name": "Gems (50 sp)",
+     "quantity": 1
+    },
+    {
+     "name": "Isolde's Pots",
+     "quantity": 1
+    },
+    {
+     "name": "Isolde's Rod",
+     "quantity": 1
     },
     {
      "name": "Oil",
